@@ -1,0 +1,7498 @@
+17:29:48.89 Cnt:27;2547
+
+17:29:48.98 Cnt:27;2547
+
+17:29:49.03 <Temp>765 <Die>=33 gp=0 err=0
+
+17:29:49.10 Cnt:27;2547
+
+17:29:49.20 Cnt:27;2546
+
+17:29:49.29 Cnt:27;2547
+
+17:29:49.40 Cnt:27;2547
+
+17:29:49.51 Cnt:27;2548
+
+17:29:49.61 Cnt:27;2548
+
+17:29:49.71 Cnt:27;2547
+
+17:29:49.75 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9187,IPA=37,vpalevel=9000
+
+17:29:49.75 <Die>=33
+
+17:29:49.92 Cnt:27;2547
+
+17:29:50.03 Cnt:27;2546
+
+17:29:50.14 Cnt:27;2547
+
+17:29:50.23 Cnt:27;2546
+
+17:29:50.30 <Temp>766 <Die>=33 gp=0 err=0
+
+17:29:50.33 Cnt:27;2546
+
+17:29:50.44 Cnt:27;2545
+
+17:29:50.55 Cnt:27;2547
+
+17:29:50.64 Cnt:27;2546
+
+17:29:50.75 Cnt:27;2546
+
+17:29:50.75 st:0 m_st=1 P_in=0
+POW:15 lim:22 cmd:0x0 load:0x0 fo:0
+HALL_st:0 HALL_vol=2 ver:0x1d
+
+17:29:50.85 Cnt:27;2546
+
+17:29:50.88 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9181,IPA=40,vpalevel=9000
+
+17:29:50.91 <Die>=33
+
+17:29:51.02 <Temp>766 <Die>=33 gp=0 err=0
+
+17:29:51.06 Cnt:26;2559
+
+17:29:51.16 Cnt:26;2593
+
+17:29:51.26 Cnt:25;2641
+
+17:29:51.31 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9199,IPA=85,vpalevel=9000
+
+17:29:51.31 <Die>=33
+
+17:29:51.35 ch:0d 01 75
+coil_ss[0]=117
+
+17:29:51.49 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9181,IPA=42,vpalevel=9000
+
+17:29:51.49 <Die>=33
+
+17:29:51.54 ch:05 01 9b
+SSP=155
+
+17:29:51.60 ch:0d 71 12
+Rx: 71 12 01 05 64 00 00 00
+
+17:29:51.67 ch:0d 51 0a
+Rx: 51 0A 00 00 82 80
+Tx: FF
+
+17:29:51.74 ch:0f 22 00
+Rx: 22 00 32
+qr:0, qm:18, q:19
+Tx: FF
+
+17:29:51.81 ch:0f 07 30
+Rx: 07 30
+Tx: 30 21 00 18
+
+17:29:52.04 ch:0d 07 31
+Rx: 07 31
+Tx: 31 1E 1E 00
+
+17:29:52.28 ch:0f 20 01
+Rx: 20 01 1E
+Tx: FF
+
+17:29:52.36 ch:0d 20 04
+Rx: 20 04 1E
+Tx: FF
+
+17:29:52.36 <Temp>767 <Die>=34 gp=5 err=0
+
+17:29:52.42 ch:0f 20 02
+Rx: 20 02 31
+Tx: FF
+
+17:29:52.50 ch:0f 20 00
+Rx: 20 00 03
+Tx: FF
+
+17:29:52.58 ch:0f 03 50
+Rx: 03 50
+CE=80
+RX:0 
+
+17:29:52.92 st:1 m_st=1 P_in=859
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:29:53.60 <Temp>766 <Die>=37 gp=15 err=0
+
+17:29:53.68 SAVE
+
+17:29:54.08 exp: 15
+
+17:29:54.08 Cnt:21;2924
+
+17:29:54.18 Cnt:20;2927
+
+17:29:54.29 Cnt:21;2925
+
+17:29:54.29 <Temp>767 <Die>=35 gp=15 err=0
+
+17:29:54.40 Cnt:21;2924
+
+17:29:54.49 Cnt:21;2923
+
+17:29:54.60 Cnt:21;2925
+
+17:29:54.70 Cnt:21;2925
+
+17:29:54.73 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9187,IPA=41,vpalevel=9000
+
+17:29:54.74 <Die>=34
+
+17:29:54.79 ch:0f 01 96
+coil_ss[0]=150
+
+17:29:54.92 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9181,IPA=41,vpalevel=9000
+
+17:29:54.93 <Die>=34
+
+17:29:54.97 ch:0d 01 97
+SSP=151
+
+17:29:55.03 ch:0d 71 12
+Rx: 71 12 00 60 64 00 00 00
+
+17:29:55.07 st:1 m_st=1 P_in=630
+POW:15 lim:22 cmd:0x0 load:0x1 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:29:55.09 ch:0f 51 0a
+Rx: 51 0A 00 00 82 00
+
+17:29:55.12 ch:0f 03 24
+Rx: 03 24
+CE=36
+RX:0 
+
+17:29:55.14 [0]bridge=0;duty=482;freq=1460;ipa=61;vpa=9145;vpk=4593;vpa_level=9000;vin=12000
+
+17:29:55.20 ch:0f 03 44
+Rx: 03 44
+CE=68
+
+17:29:55.23 [0]bridge=0;duty=500;freq=1414;ipa=64;vpa=9151;vpk=4608;vpa_level=9000;vin=12000
+
+17:29:55.29 ch:0d 03 41
+Rx: 03 41
+CE=65
+
+17:29:55.31 [0]bridge=0;duty=500;freq=1350;ipa=70;vpa=9157;vpk=5083;vpa_level=9000;vin=12000
+
+17:29:55.37 ch:0d 03 3c
+Rx: 03 3C
+CE=60
+
+17:29:55.40 [0]bridge=0;duty=500;freq=1294;ipa=80;vpa=9145;vpk=5644;vpa_level=9000;vin=12000
+
+17:29:55.47 ch:0d 03 36
+Rx: 03 36
+CE=54
+
+17:29:55.49 [0]bridge=0;duty=500;freq=1246;ipa=85;vpa=9145;vpk=6177;vpa_level=9000;vin=12000
+
+17:29:55.55 ch:0d 03 30
+Rx: 03 30
+CE=48
+
+17:29:55.57 [0]bridge=0;duty=500;freq=1198;ipa=102;vpa=9145;vpk=6724;vpa_level=9000;vin=12000
+
+17:29:55.63 ch:0d 03 28
+Rx: 03 28
+CE=40
+
+17:29:55.66 [0]bridge=0;duty=500;freq=1158;ipa=172;vpa=9145;vpk=7286;vpa_level=9000;vin=12000
+
+17:29:55.69 <Temp>768 <Die>=36 gp=5 err=0
+
+17:29:55.74 ch:0d 38 3b
+Rx: 38 3B 88 66
+
+17:29:55.79 ch:0d 03 28
+Rx: 03 28
+CE=40
+
+17:29:55.82 [0]bridge=0;duty=500;freq=1118;ipa=233;vpa=9145;vpk=7934;vpa_level=9000;vin=12000
+
+17:29:55.88 ch:0d 03 1d
+Rx: 03 1D
+CE=29
+
+17:29:55.91 [0]bridge=0;duty=500;freq=1110;ipa=238;vpa=9145;vpk=8049;vpa_level=9000;vin=12000
+
+17:29:55.97 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:56.00 [0]bridge=0;duty=500;freq=1110;ipa=238;vpa=9145;vpk=8035;vpa_level=9000;vin=12000
+
+17:29:56.06 ch:0d 03 1a
+Rx: 03 1A
+CE=26
+
+17:29:56.07 [0]bridge=0;duty=500;freq=1110;ipa=241;vpa=9145;vpk=8035;vpa_level=9000;vin=12000
+
+17:29:56.13 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:56.16 [0]bridge=0;duty=500;freq=1110;ipa=238;vpa=9145;vpk=8049;vpa_level=9000;vin=12000
+
+17:29:56.23 ch:0d 03 1a
+Rx: 03 1A
+CE=26
+
+17:29:56.24 [0]bridge=0;duty=500;freq=1110;ipa=241;vpa=9139;vpk=8078;vpa_level=9000;vin=12000
+
+17:29:56.30 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:56.34 [0]bridge=0;duty=500;freq=1110;ipa=241;vpa=9139;vpk=8049;vpa_level=9000;vin=12000
+
+17:29:56.40 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:56.41 [0]bridge=0;duty=500;freq=1110;ipa=241;vpa=9145;vpk=8078;vpa_level=9000;vin=12000
+
+17:29:56.48 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:56.51 [0]bridge=0;duty=500;freq=1110;ipa=241;vpa=9139;vpk=8064;vpa_level=9000;vin=12000
+
+17:29:56.57 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:56.59 [0]bridge=0;duty=500;freq=1110;ipa=237;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:29:56.68 ch:0d 04 1f
+Rx: 04 1F
+cploss=-87,comp=1042
+
+17:29:56.71 RP=31;RPpower=1210;Ipa=237;Vpa=9139;Papower=2165;Vin=12000;Vpk=8035
+<Die>=38
+
+17:29:56.74 ch:0d 03 1a
+Rx: 03 1A
+CE=26
+
+17:29:56.78 [0]bridge=0;duty=500;freq=1110;ipa=230;vpa=9139;vpk=8020;vpa_level=9000;vin=12000
+
+17:29:56.85 ch:0d 38 3b
+Rx: 38 3B 88 66
+
+17:29:56.90 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:56.93 [0]bridge=0;duty=500;freq=1110;ipa=230;vpa=9139;vpk=8006;vpa_level=9000;vin=12000
+
+17:29:56.99 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:57.01 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9139;vpk=8020;vpa_level=9000;vin=12000
+
+17:29:57.08 ch:0d 03 1a
+Rx: 03 1A
+CE=26
+
+17:29:57.09 <Temp>767 <Die>=38 gp=5 err=0
+
+17:29:57.11 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:29:57.17 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:57.18 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8064;vpa_level=9000;vin=12000
+
+17:29:57.21 st:1 m_st=1 P_in=2129
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:29:57.25 ch:0d 03 1a
+Rx: 03 1A
+CE=26
+
+17:29:57.28 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=7992;vpa_level=9000;vin=12000
+
+17:29:57.34 ch:0d 03 1a
+Rx: 03 1A
+CE=26
+
+17:29:57.35 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8049;vpa_level=9000;vin=12000
+
+17:29:57.42 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:57.45 [0]bridge=0;duty=500;freq=1110;ipa=228;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:29:57.51 ch:0d 03 1a
+Rx: 03 1A
+CE=26
+
+17:29:57.53 [0]bridge=0;duty=500;freq=1110;ipa=229;vpa=9139;vpk=8006;vpa_level=9000;vin=12000
+
+17:29:57.60 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:57.62 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:29:57.67 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:57.70 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8020;vpa_level=9000;vin=12000
+
+17:29:57.78 ch:0d 38 3b
+Rx: 38 3B 88 66
+
+17:29:57.83 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:57.86 [0]bridge=0;duty=500;freq=1110;ipa=230;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:29:57.92 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:57.94 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:29:58.00 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:29:58.03 <Temp>767 <Die>=38 gp=5 err=0
+[0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:29:58.09 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:29:58.12 [0]bridge=0;duty=500;freq=1110;ipa=230;vpa=9139;vpk=7992;vpa_level=9000;vin=12000
+
+17:29:58.20 ch:0d 04 20
+Rx: 04 20
+cploss=-190,comp=1043
+
+17:29:58.22 RP=32;RPpower=1250;Ipa=230;Vpa=9145;Papower=2103;Vin=12000;Vpk=7963
+<Die>=38
+
+17:29:58.26 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:29:58.30 [0]bridge=0;duty=500;freq=1110;ipa=228;vpa=9145;vpk=7977;vpa_level=9000;vin=12000
+
+17:29:58.36 ch:0d 03 17
+Rx: 03 17
+CE=23
+
+17:29:58.37 [0]bridge=0;duty=500;freq=1110;ipa=228;vpa=9145;vpk=7934;vpa_level=9000;vin=12000
+
+17:29:58.44 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:29:58.47 [0]bridge=0;duty=500;freq=1110;ipa=228;vpa=9145;vpk=7934;vpa_level=9000;vin=12000
+
+17:29:58.53 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:29:58.55 [0]bridge=0;duty=500;freq=1110;ipa=229;vpa=9145;vpk=7963;vpa_level=9000;vin=12000
+
+17:29:58.62 ch:0d 03 17
+Rx: 03 17
+CE=23
+
+17:29:58.64 [0]bridge=0;duty=500;freq=1110;ipa=230;vpa=9139;vpk=7992;vpa_level=9000;vin=12000
+
+17:29:58.70 ch:0d 03 17
+Rx: 03 17
+CE=23
+
+17:29:58.72 [0]bridge=0;duty=500;freq=1110;ipa=228;vpa=9139;vpk=7948;vpa_level=9000;vin=12000
+
+17:29:58.78 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:29:58.81 [0]bridge=0;duty=500;freq=1110;ipa=229;vpa=9145;vpk=7934;vpa_level=9000;vin=12000
+
+17:29:58.87 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:29:58.89 [0]bridge=0;duty=500;freq=1110;ipa=230;vpa=9145;vpk=7963;vpa_level=9000;vin=12000
+
+17:29:58.95 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:29:58.98 [0]bridge=0;duty=500;freq=1110;ipa=230;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:29:59.36 st:1 m_st=1 P_in=2103
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:29:59.62 <Temp>768 <Die>=39 gp=5 err=0
+
+17:30:00.05 SAVE
+
+17:30:00.45 exp: 15
+
+17:30:00.47 Cnt:21;2928
+
+17:30:00.56 Cnt:20;2928
+
+17:30:00.66 Cnt:21;2928
+
+17:30:00.77 Cnt:21;2929
+
+17:30:00.86 Cnt:21;2928
+
+17:30:00.97 Cnt:21;2929
+
+17:30:00.99 <Temp>769 <Die>=35 gp=5 err=0
+
+17:30:01.07 Cnt:21;2928
+
+17:30:01.18 Cnt:21;2930
+
+17:30:01.28 Cnt:21;2929
+
+17:30:01.38 Cnt:21;2929
+
+17:30:01.41 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9187,IPA=40,vpalevel=9000
+
+17:30:01.43 <Die>=34
+
+17:30:01.44 st:0 m_st=1 P_in=0
+POW:15 lim:22 cmd:0x0 load:0x0 fo:0
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:01.46 ch:0f 01 99
+coil_ss[0]=153
+
+17:30:01.60 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9187,IPA=38,vpalevel=9000
+
+17:30:01.60 <Die>=34
+
+17:30:01.65 ch:0f 01 99
+SSP=153
+
+17:30:01.71 ch:01 71 12
+Rx: 71 12 01 05 64 00 00 00
+
+17:30:01.76 <Temp>769 <Die>=35 gp=0 err=0
+
+17:30:01.77 ch:0d 51 0a
+Rx: 51 0A 00 00 82 80
+Tx: FF
+
+17:30:01.85 ch:0f 22 00
+Rx: 22 00 32
+qr:0, qm:18, q:16
+Tx: FF
+
+17:30:01.91 ch:0f 07 30
+Rx: 07 30
+Tx: 30 21 00 18
+
+17:30:02.15 ch:0f 07 31
+Rx: 07 31
+Tx: 31 1E 1E 00
+
+17:30:02.38 ch:0f 20 01
+Rx: 20 01 1E
+Tx: FF
+
+17:30:02.46 ch:0f 20 04
+Rx: 20 04 1E
+Tx: FF
+
+17:30:02.54 ch:0f 20 02
+Rx: 20 02 31
+Tx: FF
+
+17:30:02.61 ch:0f 20 00
+Rx: 20 00 03
+Tx: FF
+
+17:30:02.69 ch:0d 03 50
+Rx: 03 50
+CE=80
+RX:0 
+
+17:30:02.74 ch:0f 03 23
+Rx: 03 23
+CE=35
+
+17:30:02.77 [0]bridge=1;duty=332;freq=1460;ipa=84;vpa=9145;vpk=8755;vpa_level=9000;vin=12000
+
+17:30:02.80 ch:0d 03 3b
+Rx: 03 3B
+CE=59
+
+17:30:02.82 [0]bridge=1;duty=388;freq=1460;ipa=81;vpa=9145;vpk=8985;vpa_level=9000;vin=12000
+
+17:30:02.85 ch:0d 03 35
+Rx: 03 35
+CE=53
+
+17:30:02.88 [0]bridge=1;duty=436;freq=1460;ipa=88;vpa=9145;vpk=9000;vpa_level=9000;vin=12000
+
+17:30:02.91 ch:0d 03 24
+Rx: 03 24
+CE=36
+
+17:30:02.93 [0]bridge=1;duty=468;freq=1460;ipa=93;vpa=9145;vpk=9028;vpa_level=9000;vin=12000
+
+17:30:03.04 ch:0d 31 01
+Rx: 31 01 0B 5F
+Tx: 00
+
+17:30:03.04 RP=2911;RPpower=1332;Ipa=90;Vpa=9139;Papower=822;Vin=12000;Vpk=9014
+<Die>=37
+
+17:30:03.07 <Temp>768 <Die>=38 gp=15 err=0
+
+17:30:03.10 ch:0d 03 1a
+Rx: 03 1A
+CE=26
+
+17:30:03.13 [0]bridge=1;duty=492;freq=1460;ipa=186;vpa=9145;vpk=9028;vpa_level=9000;vin=12000
+
+17:30:03.16 ch:0d 03 15
+Rx: 03 15
+CE=21
+
+17:30:03.18 [0]bridge=1;duty=500;freq=1452;ipa=197;vpa=9145;vpk=9072;vpa_level=9000;vin=12000
+
+17:30:03.21 ch:0d 03 14
+Rx: 03 14
+CE=20
+
+17:30:03.24 [0]bridge=1;duty=500;freq=1436;ipa=200;vpa=9145;vpk=9230;vpa_level=9000;vin=12000
+
+17:30:03.27 ch:0d 03 11
+Rx: 03 11
+CE=17
+
+17:30:03.29 [0]bridge=1;duty=500;freq=1420;ipa=208;vpa=9145;vpk=9316;vpa_level=9000;vin=12000
+
+17:30:03.32 ch:0d 03 0f
+Rx: 03 0F
+CE=15
+
+17:30:03.35 [0]bridge=1;duty=500;freq=1412;ipa=208;vpa=9145;vpk=9403;vpa_level=9000;vin=12000
+
+17:30:03.45 ch:0d 31 01
+Rx: 31 01 0B 9D
+Tx: 00
+
+17:30:03.45 RP=2973;RPpower=1360;Ipa=202;Vpa=9145;Papower=1847;Vin=12000;Vpk=9388
+
+17:30:03.46 <Die>=39
+
+17:30:03.52 ch:0d 03 0e
+Rx: 03 0E
+CE=14
+
+17:30:03.54 [0]bridge=1;duty=500;freq=1404;ipa=205;vpa=9145;vpk=9475;vpa_level=9000;vin=12000
+
+17:30:03.57 ch:0d 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:03.60 [0]bridge=1;duty=500;freq=1396;ipa=210;vpa=9145;vpk=9561;vpa_level=9000;vin=12000
+
+17:30:03.62 st:1 m_st=1 P_in=2018
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:03.63 ch:0d 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:03.65 [0]bridge=1;duty=500;freq=1388;ipa=210;vpa=9139;vpk=9648;vpa_level=9000;vin=12000
+
+17:30:03.68 ch:0d 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:03.71 [0]bridge=1;duty=500;freq=1380;ipa=218;vpa=9139;vpk=9763;vpa_level=9000;vin=12000
+
+17:30:03.74 ch:0d 03 08
+Rx: 03 08
+CE=8
+
+17:30:03.74 [0]bridge=1;duty=500;freq=1372;ipa=221;vpa=9139;vpk=9820;vpa_level=9000;vin=12000
+
+17:30:03.87 ch:0d 31 01
+Rx: 31 01 0B BD
+Tx: FF
+
+17:30:03.87 RP=3005;RPpower=1375;Ipa=216;Vpa=9151;Papower=1976;Vin=12000;Vpk=9777
+
+17:30:03.88 <Die>=41
+
+17:30:03.94 ch:0d 03 06
+Rx: 03 06
+CE=6
+
+17:30:03.96 [0]bridge=1;duty=500;freq=1366;ipa=218;vpa=9157;vpk=9878;vpa_level=9000;vin=12000
+
+17:30:04.00 ch:0d 03 06
+Rx: 03 06
+CE=6
+
+17:30:04.01 [0]bridge=1;duty=500;freq=1360;ipa=224;vpa=9139;vpk=9806;vpa_level=9000;vin=12000
+
+17:30:04.04 ch:0d 03 04
+Rx: 03 04
+CE=4
+
+17:30:04.07 [0]bridge=1;duty=500;freq=1356;ipa=224;vpa=9139;vpk=9993;vpa_level=9000;vin=12000
+
+17:30:04.10 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:04.12 [0]bridge=1;duty=500;freq=1356;ipa=224;vpa=9145;vpk=9921;vpa_level=9000;vin=12000
+
+17:30:04.15 ch:0d 03 04
+Rx: 03 04
+CE=4
+
+17:30:04.18 [0]bridge=1;duty=500;freq=1352;ipa=226;vpa=9145;vpk=9892;vpa_level=9000;vin=12000
+
+17:30:04.29 ch:0d 31 01
+Rx: 31 01 0B D1
+Tx: FF
+
+17:30:04.31 RP=3025;RPpower=1384;Ipa=226;Vpa=9139;Papower=2065;Vin=12000;Vpk=9907
+<Die>=42
+
+17:30:04.35 ch:0d 03 03
+Rx: 03 03
+CE=3
+
+17:30:04.37 [0]bridge=1;duty=500;freq=1349;ipa=229;vpa=9145;vpk=9921;vpa_level=9000;vin=12000
+
+17:30:04.42 ch:0d 03 02
+Rx: 03 02
+CE=2
+
+17:30:04.43 [0]bridge=1;duty=500;freq=1347;ipa=229;vpa=9151;vpk=9950;vpa_level=9000;vin=12000
+
+17:30:04.47 ch:0d 03 02
+Rx: 03 02
+CE=2
+
+17:30:04.49 [0]bridge=1;duty=500;freq=1345;ipa=232;vpa=9145;vpk=10022;vpa_level=9000;vin=12000
+
+17:30:04.53 ch:0d 03 01
+Rx: 03 01
+CE=1
+
+17:30:04.54 [0]bridge=1;duty=500;freq=1344;ipa=242;vpa=9145;vpk=10022;vpa_level=9000;vin=12000
+
+17:30:04.58 ch:0d 03 08
+Rx: 03 08
+CE=8
+
+17:30:04.59 [0]bridge=1;duty=500;freq=1336;ipa=250;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:04.62 <Temp>767 <Die>=42 gp=15 err=0
+
+17:30:04.64 ch:0d 03 06
+Rx: 03 06
+CE=6
+
+17:30:04.65 [0]bridge=1;duty=500;freq=1330;ipa=378;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:04.68 ch:0d 03 12
+Rx: 03 12
+CE=18
+
+17:30:04.72 [0]bridge=1;duty=500;freq=1314;ipa=394;vpa=9139;vpk=10483;vpa_level=9000;vin=12000
+
+17:30:04.75 ch:0d 03 06
+Rx: 03 06
+CE=6
+
+17:30:04.76 [0]bridge=1;duty=500;freq=1308;ipa=365;vpa=9139;vpk=10627;vpa_level=9000;vin=12000
+
+17:30:04.79 ch:0d 03 0f
+Rx: 03 0F
+CE=15
+
+17:30:04.83 [0]bridge=1;duty=500;freq=1300;ipa=376;vpa=9145;vpk=10814;vpa_level=9000;vin=12000
+
+17:30:04.86 ch:0d 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:04.89 [0]bridge=1;duty=500;freq=1292;ipa=362;vpa=9145;vpk=10958;vpa_level=9000;vin=12000
+
+17:30:04.90 ch:0d 03 08
+Rx: 03 08
+CE=8
+
+17:30:04.92 [0]bridge=1;duty=500;freq=1284;ipa=378;vpa=9163;vpk=11160;vpa_level=9000;vin=12000
+
+17:30:04.97 ch:0d 03 09
+Rx: 03 09
+CE=9
+
+17:30:04.98 [0]bridge=1;duty=500;freq=1275;ipa=453;vpa=9139;vpk=11304;vpa_level=9000;vin=12000
+
+17:30:05.03 ch:0f 03 fe
+Rx: 03 FE
+CE=-2
+
+17:30:05.04 [0]bridge=1;duty=500;freq=1277;ipa=554;vpa=9133;vpk=11232;vpa_level=9000;vin=12000
+
+17:30:05.08 ch:0f 03 fb
+Rx: 03 FB
+CE=-5
+
+17:30:05.09 [0]bridge=1;duty=500;freq=1282;ipa=605;vpa=9133;vpk=11102;vpa_level=9000;vin=12000
+
+17:30:05.12 ch:0f 03 f4
+Rx: 03 F4
+CE=-12
+
+17:30:05.15 [0]bridge=1;duty=500;freq=1290;ipa=656;vpa=9133;vpk=10944;vpa_level=9000;vin=12000
+
+17:30:05.19 ch:0f 03 f5
+Rx: 03 F5
+CE=-11
+
+17:30:05.20 [0]bridge=1;duty=500;freq=1298;ipa=696;vpa=9133;vpk=11059;vpa_level=9000;vin=12000
+
+17:30:05.23 ch:0f 03 ff
+Rx: 03 FF
+CE=-1
+
+17:30:05.26 [0]bridge=1;duty=500;freq=1299;ipa=752;vpa=9109;vpk=11203;vpa_level=9000;vin=12000
+
+17:30:05.29 ch:03 03 02
+Rx: 03 02
+CE=2
+
+17:30:05.31 [0]bridge=1;duty=500;freq=1297;ipa=832;vpa=9127;vpk=11448;vpa_level=9000;vin=12000
+
+17:30:05.40 ch:01 03 02
+Rx: 03 02
+CE=2
+
+17:30:05.42 [0]bridge=1;duty=500;freq=1295;ipa=960;vpa=9127;vpk=11822;vpa_level=9000;vin=12000
+
+17:30:05.45 ch:03 03 11
+Rx: 03 11
+CE=17
+
+17:30:05.48 [0]bridge=1;duty=500;freq=1279;ipa=1061;vpa=9121;vpk=12326;vpa_level=9000;vin=12000
+
+17:30:05.52 ch:03 03 17
+Rx: 03 17
+CE=23
+
+17:30:05.55 [0]bridge=1;duty=500;freq=1263;ipa=1173;vpa=9121;vpk=12816;vpa_level=9000;vin=12000
+
+17:30:05.63 <Temp>766 <Die>=50 gp=15 err=0
+ch:03 03 1d
+Rx: 03 1D
+CE=29
+
+17:30:05.66 [0]bridge=1;duty=500;freq=1239;ipa=1360;vpa=9121;vpk=13392;vpa_level=9000;vin=12000
+
+17:30:05.80 ch:03 03 19
+Rx: 03 19
+CE=25
+
+17:30:05.81 [0]bridge=1;duty=500;freq=1215;ipa=1514;vpa=9115;vpk=14040;vpa_level=9000;vin=12000
+
+17:30:05.83 st:1 m_st=1 P_in=14258
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:05.92 ch:0f 31 02
+Rx: 31 02 5F 8E
+Tx: 00
+
+17:30:05.94 RP=24462;RPpower=11197;Ipa=1517;Vpa=9121;Papower=13836;Vin=12000;Vpk=14040
+<Die>=55
+
+17:30:06.00 ch:0f 03 05
+Rx: 03 05
+CE=5
+
+17:30:06.00 [0]bridge=1;duty=500;freq=1210;ipa=1517;vpa=9115;vpk=14155;vpa_level=9000;vin=12000
+
+17:30:06.06 ch:0b 03 01
+Rx: 03 01
+CE=1
+
+17:30:06.07 [0]bridge=1;duty=500;freq=1209;ipa=1522;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:06.11 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.12 [0]bridge=1;duty=500;freq=1209;ipa=1520;vpa=9121;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:06.15 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.17 [0]bridge=1;duty=500;freq=1209;ipa=1522;vpa=9121;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:06.22 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.23 [0]bridge=1;duty=500;freq=1209;ipa=1522;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:06.26 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.29 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:06.33 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.36 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9121;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:06.39 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.39 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9121;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:06.43 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.45 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:06.50 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.51 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:06.54 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.56 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:06.61 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.62 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9121;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:06.65 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.67 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:06.70 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.73 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:06.76 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.78 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:06.83 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.83 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:06.87 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.89 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:06.94 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:06.95 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:06.98 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.00 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9121;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:07.05 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.05 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:07.10 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.11 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:07.16 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.17 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9127;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:07.20 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.22 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:07.25 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.27 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9127;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:07.31 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.33 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:07.36 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.39 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:07.39 <Temp>763 <Die>=61 gp=15 err=0
+
+17:30:07.42 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.44 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:07.55 ch:0f 31 02
+Rx: 31 02 62 12
+Tx: 00
+
+17:30:07.56 RP=25106;RPpower=11492;Ipa=1528;Vpa=9127;Papower=13946;Vin=12000;Vpk=14169
+
+17:30:07.56 <Die>=61
+
+17:30:07.63 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.65 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:07.69 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.71 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:07.74 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.75 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:07.80 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.80 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:07.85 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.88 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:07.91 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.91 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14155;vpa_level=9000;vin=12000
+
+17:30:07.96 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:07.98 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14155;vpa_level=9000;vin=12000
+
+17:30:08.01 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.04 st:1 m_st=1 P_in=13936
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+[0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14126;vpa_level=9000;vin=12000
+
+17:30:08.07 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.09 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:08.12 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.15 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14112;vpa_level=9000;vin=12000
+
+17:30:08.18 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.22 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:08.23 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.25 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14112;vpa_level=9000;vin=12000
+
+17:30:08.29 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.31 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:08.34 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.36 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:08.40 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.40 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9121;vpk=14126;vpa_level=9000;vin=12000
+
+17:30:08.45 ch:09 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.50 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14126;vpa_level=9000;vin=12000
+
+17:30:08.51 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.51 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9121;vpk=14126;vpa_level=9000;vin=12000
+
+17:30:08.56 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.59 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9121;vpk=14126;vpa_level=9000;vin=12000
+
+17:30:08.62 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.64 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9121;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:08.67 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.70 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14155;vpa_level=9000;vin=12000
+
+17:30:08.73 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.76 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:08.79 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.79 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9121;vpk=14126;vpa_level=9000;vin=12000
+
+17:30:08.83 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.85 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9127;vpk=14126;vpa_level=9000;vin=12000
+
+17:30:08.90 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.90 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:08.94 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:08.96 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14126;vpa_level=9000;vin=12000
+
+17:30:09.01 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:09.01 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:09.05 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:09.08 [0]bridge=1;duty=500;freq=1209;ipa=1536;vpa=9127;vpk=14140;vpa_level=9000;vin=12000
+
+17:30:09.16 <Temp>762 <Die>=63 gp=15 err=0
+
+17:30:09.18 ch:0f 31 02
+Rx: 31 02 62 47
+Tx: FF
+
+17:30:09.19 RP=25159;RPpower=11516;Ipa=1530;Vpa=9127;Papower=13964;Vin=12000;Vpk=14155
+
+17:30:09.23 <Die>=63
+
+17:30:09.27 ov:266,1536,14019---->
+
+17:30:09.38 ch:0d 31 00
+Rx: 31 00 0B DC
+cploss=-225,comp=1200
+
+17:30:09.40 RP=3036;RPpower=1389;Ipa=258;Vpa=9163;Papower=2364;Vin=12000;Vpk=11131
+
+17:30:09.41 <Die>=56
+
+17:30:09.45 ch:0d 03 fc
+Rx: 03 FC
+CE=-4
+
+17:30:09.48 [0]bridge=1;duty=500;freq=1293;ipa=272;vpa=9157;vpk=11016;vpa_level=9000;vin=12000
+
+17:30:09.63 ch:0d 03 fd
+Rx: 03 FD
+CE=-3
+
+17:30:09.63 [0]bridge=1;duty=500;freq=1296;ipa=272;vpa=9157;vpk=11001;vpa_level=9000;vin=12000
+
+17:30:09.80 ch:0d 03 fe
+Rx: 03 FE
+CE=-2
+
+17:30:09.83 [0]bridge=1;duty=500;freq=1298;ipa=272;vpa=9157;vpk=10944;vpa_level=9000;vin=12000
+
+17:30:09.99 ch:0d 03 ff
+Rx: 03 FF
+CE=-1
+
+17:30:10.00 [0]bridge=1;duty=500;freq=1299;ipa=274;vpa=9151;vpk=10929;vpa_level=9000;vin=12000
+
+17:30:10.05 <Temp>762 <Die>=51 gp=15 err=0
+
+17:30:10.16 ch:0d 03 fe
+Rx: 03 FE
+CE=-2
+
+17:30:10.19 [0]bridge=1;duty=500;freq=1301;ipa=266;vpa=9151;vpk=10872;vpa_level=9000;vin=12000
+st:1 m_st=1 P_in=2633
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:10.33 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:10.35 [0]bridge=1;duty=500;freq=1301;ipa=264;vpa=9151;vpk=10872;vpa_level=9000;vin=12000
+
+17:30:10.52 ch:0d 03 ff
+Rx: 03 FF
+CE=-1
+
+17:30:10.52 [0]bridge=1;duty=500;freq=1302;ipa=266;vpa=9157;vpk=10857;vpa_level=9000;vin=12000
+
+17:30:10.69 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:10.73 [0]bridge=1;duty=500;freq=1302;ipa=266;vpa=9151;vpk=10843;vpa_level=9000;vin=12000
+
+17:30:10.87 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:10.88 [0]bridge=1;duty=500;freq=1302;ipa=266;vpa=9151;vpk=10828;vpa_level=9000;vin=12000
+
+17:30:10.99 ch:0d 31 00
+Rx: 31 00 0F 67
+cploss=-614,comp=1225
+
+17:30:11.02 RP=3943;RPpower=1804;Ipa=264;Vpa=9151;Papower=2415;Vin=12000;Vpk=10843
+<Die>=48
+
+17:30:11.06 ch:0d 03 dd
+Rx: 03 DD
+CE=-35
+
+17:30:11.09 [0]bridge=1;duty=500;freq=1334;ipa=245;vpa=9151;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:11.15 ch:0d 03 e6
+Rx: 03 E6
+CE=-26
+
+17:30:11.16 [0]bridge=1;duty=500;freq=1358;ipa=237;vpa=9163;vpk=9907;vpa_level=9000;vin=12000
+
+17:30:11.23 ch:0d 03 eb
+Rx: 03 EB
+CE=-21
+
+17:30:11.26 [0]bridge=1;duty=500;freq=1374;ipa=234;vpa=9145;vpk=9792;vpa_level=9000;vin=12000
+
+17:30:11.32 ch:0d 03 ee
+Rx: 03 EE
+CE=-18
+
+17:30:11.35 [0]bridge=1;duty=500;freq=1390;ipa=221;vpa=9145;vpk=9676;vpa_level=9000;vin=12000
+
+17:30:11.40 ch:0d 03 f1
+Rx: 03 F1
+CE=-15
+
+17:30:11.43 [0]bridge=1;duty=500;freq=1398;ipa=218;vpa=9151;vpk=9590;vpa_level=9000;vin=12000
+
+17:30:11.50 ch:0d 03 f2
+Rx: 03 F2
+CE=-14
+
+17:30:11.51 [0]bridge=1;duty=500;freq=1406;ipa=229;vpa=9151;vpk=9460;vpa_level=9000;vin=12000
+
+17:30:11.57 ch:0d 03 f6
+Rx: 03 F6
+CE=-10
+
+17:30:11.60 [0]bridge=1;duty=500;freq=1414;ipa=221;vpa=9157;vpk=9374;vpa_level=9000;vin=12000
+
+17:30:11.68 <Temp>761 <Die>=46 gp=15 err=0
+
+17:30:11.75 ch:0f 03 08
+Rx: 03 08
+CE=8
+
+17:30:11.76 [0]bridge=1;duty=500;freq=1406;ipa=634;vpa=9145;vpk=10152;vpa_level=9000;vin=12000
+
+17:30:11.82 ch:0f 03 08
+Rx: 03 08
+CE=8
+
+17:30:11.85 [0]bridge=1;duty=500;freq=1398;ipa=653;vpa=9133;vpk=10267;vpa_level=9000;vin=12000
+
+17:30:11.92 ch:03 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:11.95 [0]bridge=1;duty=500;freq=1390;ipa=725;vpa=9145;vpk=10497;vpa_level=9000;vin=12000
+
+17:30:12.00 ch:03 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:12.03 [0]bridge=1;duty=500;freq=1382;ipa=746;vpa=9139;vpk=10656;vpa_level=9000;vin=12000
+
+17:30:12.09 ch:0f 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:12.11 [0]bridge=1;duty=500;freq=1374;ipa=789;vpa=9127;vpk=10843;vpa_level=9000;vin=12000
+
+17:30:12.17 ch:0f 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:12.20 [0]bridge=1;duty=500;freq=1366;ipa=810;vpa=9133;vpk=10972;vpa_level=9000;vin=12000
+
+17:30:12.26 ch:0f 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:12.28 [0]bridge=1;duty=500;freq=1358;ipa=834;vpa=9145;vpk=11088;vpa_level=9000;vin=12000
+
+17:30:12.32 st:1 m_st=1 P_in=7507
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:12.34 ch:07 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:12.37 [0]bridge=1;duty=500;freq=1350;ipa=858;vpa=9139;vpk=11246;vpa_level=9000;vin=12000
+
+17:30:12.43 ch:0f 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:12.46 [0]bridge=1;duty=500;freq=1342;ipa=890;vpa=9127;vpk=11376;vpa_level=9000;vin=12000
+
+17:30:12.56 ch:0f 31 00
+Rx: 31 00 3E B6
+cploss=-1100,comp=1812
+
+17:30:12.58 RP=16054;RPpower=7348;Ipa=882;Vpa=9139;Papower=8060;Vin=12000;Vpk=11404
+<Die>=51
+
+17:30:12.62 ch:0f 03 09
+Rx: 03 09
+CE=9
+
+17:30:12.64 [0]bridge=1;duty=500;freq=1333;ipa=920;vpa=9139;vpk=11577;vpa_level=9000;vin=12000
+
+17:30:12.70 ch:0f 03 09
+Rx: 03 09
+CE=9
+
+17:30:12.72 [0]bridge=1;duty=500;freq=1324;ipa=941;vpa=9133;vpk=11750;vpa_level=9000;vin=12000
+
+17:30:12.80 ch:0f 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:12.81 [0]bridge=1;duty=500;freq=1316;ipa=976;vpa=9133;vpk=11851;vpa_level=9000;vin=12000
+
+17:30:12.87 ch:0f 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:12.91 [0]bridge=1;duty=500;freq=1308;ipa=1016;vpa=9127;vpk=12052;vpa_level=9000;vin=12000
+
+17:30:12.97 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:12.99 [0]bridge=1;duty=500;freq=1300;ipa=1053;vpa=9133;vpk=12196;vpa_level=9000;vin=12000
+
+17:30:13.06 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:13.07 [0]bridge=1;duty=500;freq=1292;ipa=1093;vpa=9127;vpk=12456;vpa_level=9000;vin=12000
+
+17:30:13.13 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:13.17 [0]bridge=1;duty=500;freq=1284;ipa=1136;vpa=9133;vpk=12643;vpa_level=9000;vin=12000
+
+17:30:13.21 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:13.24 [0]bridge=1;duty=500;freq=1276;ipa=1184;vpa=9133;vpk=12873;vpa_level=9000;vin=12000
+
+17:30:13.31 ch:0f 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:13.34 [0]bridge=1;duty=500;freq=1268;ipa=1232;vpa=9127;vpk=13118;vpa_level=9000;vin=12000
+
+17:30:13.38 ch:0f 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:13.42 [0]bridge=1;duty=500;freq=1260;ipa=1285;vpa=9127;vpk=13377;vpa_level=9000;vin=12000
+
+17:30:13.43 <Temp>759 <Die>=57 gp=15 err=0
+
+17:30:13.48 ch:0f 03 0d
+Rx: 03 0D
+CE=13
+
+17:30:13.51 [0]bridge=1;duty=500;freq=1252;ipa=1328;vpa=9127;vpk=13608;vpa_level=9000;vin=12000
+
+17:30:13.56 ch:0f 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:13.59 [0]bridge=1;duty=500;freq=1244;ipa=1424;vpa=9127;vpk=13910;vpa_level=9000;vin=12000
+
+17:30:13.65 ch:0f 03 0d
+Rx: 03 0D
+CE=13
+
+17:30:13.68 [0]bridge=1;duty=500;freq=1236;ipa=1488;vpa=9127;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:13.72 exp: 54
+
+17:30:13.75 Cnt:22;2948
+
+17:30:13.81 Cnt:21;2920
+
+17:30:13.92 Cnt:21;2922
+
+17:30:14.03 Cnt:21;2921
+
+17:30:14.06 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9199,IPA=41,vpalevel=9000
+
+17:30:14.06 <Die>=44
+
+17:30:14.11 ch:0f 01 99
+coil_ss[0]=153
+
+17:30:14.23 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9199,IPA=40,vpalevel=9000
+
+17:30:14.26 <Die>=42
+
+17:30:14.28 <Temp>760 <Die>=42 gp=0 err=0
+
+17:30:14.30 ch:0f 01 99
+SSP=153
+
+17:30:14.36 ch:0d 71 12
+Rx: 71 12 01 05 64 00 00 00
+
+17:30:14.40 ch:0d 51 0a
+Rx: 51 0A 00 00 82 80
+Tx: FF
+
+17:30:14.48 ch:0f 22 00
+Rx: 22 00 32
+qr:0, qm:18, q:16
+Tx: FF
+
+17:30:14.53 st:1 m_st=1 P_in=549
+POW:15 lim:22 cmd:0x0 load:0x1 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:14.56 ch:0f 07 30
+Rx: 07 30
+Tx: 30 21 00 18
+
+17:30:14.78 ch:0d 07 31
+Rx: 07 31
+Tx: 31 1E 1E 00
+
+17:30:15.02 ch:0f 20 01
+Rx: 20 01 1E
+Tx: FF
+
+17:30:15.11 ch:07 20 04
+Rx: 20 04 1E
+Tx: FF
+
+17:30:15.18 ch:0f 20 02
+Rx: 20 02 31
+Tx: FF
+
+17:30:15.25 ch:0f 20 00
+Rx: 20 00 03
+Tx: FF
+
+17:30:15.33 ch:0d 03 50
+Rx: 03 50
+CE=80
+RX:0 
+
+17:30:15.53 <Temp>760 <Die>=40 gp=15 err=0
+
+17:30:16.43 SAVE
+
+17:30:16.60 st:1 m_st=1 P_in=777
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:16.78 <Temp>759 <Die>=40 gp=15 err=0
+
+17:30:16.83 exp: 15
+
+17:30:16.83 Cnt:21;2924
+
+17:30:16.94 Cnt:21;2924
+
+17:30:17.03 Cnt:21;2924
+
+17:30:17.14 Cnt:21;2924
+
+17:30:17.30 Cnt:21;2923
+
+17:30:17.35 Cnt:21;2924
+
+17:30:17.44 Cnt:21;2923
+
+17:30:17.47 <Temp>760 <Die>=37 gp=15 err=0
+
+17:30:17.55 Cnt:21;2923
+
+17:30:17.64 Cnt:21;2924
+
+17:30:17.76 Cnt:21;2924
+
+17:30:17.79 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9187,IPA=42,vpalevel=9000
+
+17:30:17.79 <Die>=36
+
+17:30:17.83 ch:0f 01 99
+coil_ss[0]=153
+
+17:30:17.97 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9187,IPA=41,vpalevel=9000
+
+17:30:17.97 <Die>=36
+
+17:30:18.02 ch:07 01 99
+SSP=153
+
+17:30:18.08 ch:0d 71 12
+Rx: 71 12 00 60 64 00 00 00
+
+17:30:18.15 ch:0d 51 0a
+Rx: 51 0A 00 00 82 00
+
+17:30:18.18 ch:0f 03 22
+Rx: 03 22
+CE=34
+RX:0 
+
+17:30:18.19 [0]bridge=0;duty=482;freq=1460;ipa=61;vpa=9145;vpk=4593;vpa_level=9000;vin=12000
+
+17:30:18.26 ch:0d 03 43
+Rx: 03 43
+CE=67
+
+17:30:18.29 [0]bridge=0;duty=500;freq=1414;ipa=66;vpa=9151;vpk=4593;vpa_level=9000;vin=12000
+
+17:30:18.34 ch:0d 03 41
+Rx: 03 41
+CE=65
+
+17:30:18.37 [0]bridge=0;duty=500;freq=1350;ipa=72;vpa=9139;vpk=5112;vpa_level=9000;vin=12000
+
+17:30:18.43 ch:0d 03 3c
+Rx: 03 3C
+CE=60
+
+17:30:18.45 [0]bridge=0;duty=500;freq=1294;ipa=78;vpa=9145;vpk=5630;vpa_level=9000;vin=12000
+
+17:30:18.51 ch:0d 03 36
+Rx: 03 36
+CE=54
+
+17:30:18.54 [0]bridge=0;duty=500;freq=1246;ipa=85;vpa=9151;vpk=6163;vpa_level=9000;vin=12000
+
+17:30:18.62 ch:0d 03 2f
+Rx: 03 2F
+CE=47
+
+17:30:18.63 [0]bridge=0;duty=500;freq=1206;ipa=184;vpa=9145;vpk=6681;vpa_level=9000;vin=12000
+
+17:30:18.71 ch:0d 38 3b
+Rx: 38 3B 88 66
+
+17:30:18.74 st:1 m_st=1 P_in=1664
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:18.78 ch:0d 03 2f
+Rx: 03 2F
+CE=47
+
+17:30:18.80 [0]bridge=0;duty=500;freq=1166;ipa=204;vpa=9145;vpk=7185;vpa_level=9000;vin=12000
+
+17:30:18.85 ch:0d 03 28
+Rx: 03 28
+CE=40
+
+17:30:18.87 <Temp>760 <Die>=38 gp=5 err=0
+
+17:30:18.89 [0]bridge=0;duty=500;freq=1126;ipa=222;vpa=9145;vpk=7804;vpa_level=9000;vin=12000
+
+17:30:18.95 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:30:18.98 [0]bridge=0;duty=500;freq=1110;ipa=176;vpa=9145;vpk=7905;vpa_level=9000;vin=12000
+
+17:30:19.03 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:30:19.06 [0]bridge=0;duty=500;freq=1110;ipa=238;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:19.12 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:19.14 [0]bridge=0;duty=500;freq=1110;ipa=236;vpa=9145;vpk=8107;vpa_level=9000;vin=12000
+
+17:30:19.20 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:19.23 [0]bridge=0;duty=500;freq=1110;ipa=236;vpa=9145;vpk=8049;vpa_level=9000;vin=12000
+
+17:30:19.30 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:19.32 [0]bridge=0;duty=500;freq=1110;ipa=238;vpa=9145;vpk=7992;vpa_level=9000;vin=12000
+
+17:30:19.37 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:19.40 [0]bridge=0;duty=500;freq=1110;ipa=236;vpa=9151;vpk=8020;vpa_level=9000;vin=12000
+
+17:30:19.47 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:19.48 [0]bridge=0;duty=500;freq=1110;ipa=236;vpa=9145;vpk=8020;vpa_level=9000;vin=12000
+
+17:30:19.54 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:19.57 [0]bridge=0;duty=500;freq=1110;ipa=236;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:19.64 ch:0d 38 3b
+Rx: 38 3B 88 66
+
+17:30:19.70 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:19.73 [0]bridge=0;duty=500;freq=1110;ipa=240;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:19.82 ch:0d 04 20
+Rx: 04 20
+cploss=-119,comp=1045
+
+17:30:19.83 RP=32;RPpower=1250;Ipa=238;Vpa=9145;Papower=2176;Vin=12000;Vpk=8020
+
+17:30:19.84 <Die>=40
+
+17:30:19.88 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:30:19.90 [0]bridge=0;duty=500;freq=1110;ipa=230;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:19.96 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:19.99 [0]bridge=0;duty=500;freq=1110;ipa=228;vpa=9145;vpk=8020;vpa_level=9000;vin=12000
+
+17:30:20.06 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:20.07 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:20.13 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:20.16 [0]bridge=0;duty=500;freq=1110;ipa=229;vpa=9145;vpk=8020;vpa_level=9000;vin=12000
+
+17:30:20.23 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:20.24 [0]bridge=0;duty=500;freq=1110;ipa=233;vpa=9145;vpk=8035;vpa_level=9000;vin=12000
+
+17:30:20.30 <Temp>760 <Die>=40 gp=5 err=0
+
+17:30:20.30 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:20.34 [0]bridge=0;duty=500;freq=1110;ipa=230;vpa=9145;vpk=7963;vpa_level=9000;vin=12000
+
+17:30:20.40 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:20.42 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8020;vpa_level=9000;vin=12000
+
+17:30:20.48 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:20.51 [0]bridge=0;duty=500;freq=1110;ipa=229;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:20.57 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:20.59 [0]bridge=0;duty=500;freq=1110;ipa=233;vpa=9145;vpk=8020;vpa_level=9000;vin=12000
+
+17:30:20.67 ch:0d 38 3b
+Rx: 38 3B 88 66
+
+17:30:20.73 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:20.74 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8107;vpa_level=9000;vin=12000
+
+17:30:20.81 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:20.84 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:20.91 st:1 m_st=1 P_in=2101
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=4 ver:0x1d
+ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:20.93 [0]bridge=0;duty=500;freq=1110;ipa=228;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:20.98 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:21.01 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:21.07 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:21.09 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:21.15 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:21.18 [0]bridge=0;duty=500;freq=1110;ipa=232;vpa=9145;vpk=7992;vpa_level=9000;vin=12000
+
+17:30:21.23 <Temp>760 <Die>=41 gp=5 err=0
+
+17:30:21.25 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:21.26 [0]bridge=0;duty=500;freq=1110;ipa=230;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:21.36 ch:0d 04 20
+Rx: 04 20
+cploss=-174,comp=1045
+
+17:30:21.36 RP=32;RPpower=1250;Ipa=232;Vpa=9145;Papower=2121;Vin=12000;Vpk=8006
+
+17:30:21.37 <Die>=41
+
+17:30:21.43 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:21.45 [0]bridge=0;duty=500;freq=1110;ipa=229;vpa=9151;vpk=8020;vpa_level=9000;vin=12000
+
+17:30:21.51 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:21.53 [0]bridge=0;duty=500;freq=1110;ipa=229;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:21.59 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:21.62 [0]bridge=0;duty=500;freq=1110;ipa=229;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:21.69 ch:0d 03 19
+Rx: 03 19
+CE=25
+
+17:30:21.70 [0]bridge=0;duty=500;freq=1110;ipa=226;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:21.76 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:21.79 [0]bridge=0;duty=500;freq=1110;ipa=228;vpa=9145;vpk=7992;vpa_level=9000;vin=12000
+
+17:30:21.86 ch:0d 03 18
+Rx: 03 18
+CE=24
+
+17:30:21.87 [0]bridge=0;duty=500;freq=1110;ipa=229;vpa=9145;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:22.79 <Temp>760 <Die>=41 gp=5 err=0
+
+17:30:22.95 SAVE
+
+17:30:23.03 st:1 m_st=1 P_in=2094
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:23.35 exp: 15
+
+17:30:23.36 Cnt:21;2925
+
+17:30:23.46 Cnt:21;2925
+
+17:30:23.57 Cnt:21;2924
+
+17:30:23.66 Cnt:21;2924
+
+17:30:23.77 Cnt:21;2924
+
+17:30:23.87 Cnt:21;2924
+
+17:30:23.97 Cnt:21;2926
+
+17:30:24.08 Cnt:21;2925
+
+17:30:24.11 <Temp>761 <Die>=36 gp=5 err=0
+
+17:30:24.17 Cnt:21;2926
+
+17:30:24.28 Cnt:21;2924
+
+17:30:24.31 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9193,IPA=40,vpalevel=9000
+
+17:30:24.33 <Die>=36
+
+17:30:24.36 ch:0f 01 99
+coil_ss[0]=153
+
+17:30:24.50 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9187,IPA=41,vpalevel=9000
+
+17:30:24.52 <Die>=36
+
+17:30:24.55 ch:0f 01 99
+SSP=153
+
+17:30:24.62 ch:0d 71 12
+Rx: 71 12 01 05 64 00 00 00
+
+17:30:24.66 ch:0d 51 0a
+Rx: 51 0A 00 00 82 80
+Tx: FF
+
+17:30:24.74 ch:0f 22 00
+Rx: 22 00 32
+qr:0, qm:18, q:16
+Tx: FF
+
+17:30:24.82 ch:0f 07 30
+Rx: 07 30
+Tx: 30 21 00 18
+
+17:30:24.90 <Temp>762 <Die>=36 gp=5 err=0
+
+17:30:25.04 ch:0f 07 31
+Rx: 07 31
+Tx: 31 1E 1E 00
+
+17:30:25.16 st:1 m_st=1 P_in=558
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:25.27 ch:0d 20 01
+Rx: 20 01 1E
+Tx: FF
+
+17:30:25.35 ch:0d 20 04
+Rx: 20 04 1E
+Tx: FF
+
+17:30:25.43 ch:0f 20 02
+Rx: 20 02 31
+Tx: FF
+
+17:30:25.51 ch:0f 20 00
+Rx: 20 00 03
+Tx: FF
+
+17:30:25.58 ch:0d 03 50
+Rx: 03 50
+CE=80
+RX:0 
+
+17:30:25.63 ch:0f 03 24
+Rx: 03 24
+CE=36
+
+17:30:25.66 [0]bridge=1;duty=332;freq=1460;ipa=86;vpa=9151;vpk=8683;vpa_level=9000;vin=12000
+
+17:30:25.70 ch:0d 03 3d
+Rx: 03 3D
+CE=61
+
+17:30:25.71 [0]bridge=1;duty=388;freq=1460;ipa=82;vpa=9145;vpk=8928;vpa_level=9000;vin=12000
+
+17:30:25.74 ch:0d 03 36
+Rx: 03 36
+CE=54
+
+17:30:25.77 [0]bridge=1;duty=436;freq=1460;ipa=88;vpa=9145;vpk=8985;vpa_level=9000;vin=12000
+
+17:30:25.81 ch:0d 03 24
+Rx: 03 24
+CE=36
+
+17:30:25.82 [0]bridge=1;duty=468;freq=1460;ipa=94;vpa=9145;vpk=9057;vpa_level=9000;vin=12000
+
+17:30:25.93 ch:0d 31 01
+Rx: 31 01 0B 5D
+Tx: 00
+
+17:30:25.96 RP=2909;RPpower=1331;Ipa=90;Vpa=9139;Papower=822;Vin=12000;Vpk=9057
+<Die>=39
+
+17:30:25.99 ch:0d 03 1b
+Rx: 03 1B
+CE=27
+
+17:30:26.02 [0]bridge=1;duty=492;freq=1460;ipa=186;vpa=9145;vpk=9043;vpa_level=9000;vin=12000
+
+17:30:26.06 ch:0d 03 16
+Rx: 03 16
+CE=22
+
+17:30:26.07 [0]bridge=1;duty=500;freq=1452;ipa=192;vpa=9145;vpk=9100;vpa_level=9000;vin=12000
+
+17:30:26.10 ch:0d 03 14
+Rx: 03 14
+CE=20
+
+17:30:26.13 [0]bridge=1;duty=500;freq=1436;ipa=197;vpa=9145;vpk=9230;vpa_level=9000;vin=12000
+
+17:30:26.16 ch:0d 03 12
+Rx: 03 12
+CE=18
+
+17:30:26.19 [0]bridge=1;duty=500;freq=1420;ipa=202;vpa=9151;vpk=9316;vpa_level=9000;vin=12000
+
+17:30:26.22 ch:0d 03 10
+Rx: 03 10
+CE=16
+
+17:30:26.24 [0]bridge=1;duty=500;freq=1404;ipa=208;vpa=9151;vpk=9489;vpa_level=9000;vin=12000
+
+17:30:26.26 <Temp>760 <Die>=41 gp=15 err=0
+
+17:30:26.34 ch:0d 31 01
+Rx: 31 01 0B 9F
+Tx: 00
+
+17:30:26.35 RP=2975;RPpower=1361;Ipa=205;Vpa=9145;Papower=1874;Vin=12000;Vpk=9489
+<Die>=41
+
+17:30:26.41 ch:0d 03 0d
+Rx: 03 0D
+CE=13
+
+17:30:26.44 [0]bridge=1;duty=500;freq=1396;ipa=210;vpa=9145;vpk=9590;vpa_level=9000;vin=12000
+
+17:30:26.47 ch:0d 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:26.50 [0]bridge=1;duty=500;freq=1388;ipa=213;vpa=9151;vpk=9676;vpa_level=9000;vin=12000
+
+17:30:26.52 ch:0d 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:26.55 [0]bridge=1;duty=500;freq=1380;ipa=216;vpa=9145;vpk=9748;vpa_level=9000;vin=12000
+
+17:30:26.58 ch:0d 03 09
+Rx: 03 09
+CE=9
+
+17:30:26.61 [0]bridge=1;duty=500;freq=1371;ipa=218;vpa=9145;vpk=9835;vpa_level=9000;vin=12000
+
+17:30:26.62 ch:05 03 07
+Rx: 03 07
+CE=7
+
+17:30:26.66 [0]bridge=1;duty=500;freq=1364;ipa=226;vpa=9139;vpk=9835;vpa_level=9000;vin=12000
+
+17:30:26.76 ch:0d 31 01
+Rx: 31 01 0B C2
+Tx: FF
+
+17:30:26.79 RP=3010;RPpower=1377;Ipa=218;Vpa=9139;Papower=1992;Vin=12000;Vpk=9864
+<Die>=42
+
+17:30:26.83 ch:0d 03 06
+Rx: 03 06
+CE=6
+
+17:30:26.85 [0]bridge=1;duty=500;freq=1358;ipa=226;vpa=9151;vpk=9878;vpa_level=9000;vin=12000
+
+17:30:26.88 ch:0d 03 05
+Rx: 03 05
+CE=5
+
+17:30:26.91 [0]bridge=1;duty=500;freq=1353;ipa=226;vpa=9151;vpk=9907;vpa_level=9000;vin=12000
+
+17:30:26.94 ch:0d 03 04
+Rx: 03 04
+CE=4
+
+17:30:26.96 [0]bridge=1;duty=500;freq=1349;ipa=229;vpa=9151;vpk=9950;vpa_level=9000;vin=12000
+
+17:30:26.99 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:27.01 [0]bridge=1;duty=500;freq=1349;ipa=229;vpa=9145;vpk=9936;vpa_level=9000;vin=12000
+
+17:30:27.05 ch:0d 03 03
+Rx: 03 03
+CE=3
+
+17:30:27.08 [0]bridge=1;duty=500;freq=1346;ipa=232;vpa=9145;vpk=10008;vpa_level=9000;vin=12000
+
+17:30:27.18 ch:0d 31 01
+Rx: 31 01 0B D3
+Tx: FF
+
+17:30:27.21 RP=3027;RPpower=1385;Ipa=229;Vpa=9151;Papower=2095;Vin=12000;Vpk=10036
+<Die>=43
+
+17:30:27.26 ch:0d 03 02
+Rx: 03 02
+CE=2
+
+17:30:27.27 [0]bridge=1;duty=500;freq=1344;ipa=232;vpa=9151;vpk=10051;vpa_level=9000;vin=12000
+
+17:30:27.31 ch:0d 03 02
+Rx: 03 02
+CE=2
+
+17:30:27.33 [0]bridge=1;duty=500;freq=1342;ipa=234;vpa=9145;vpk=10036;vpa_level=9000;vin=12000
+st:1 m_st=1 P_in=2160
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:27.36 ch:0d 03 01
+Rx: 03 01
+CE=1
+
+17:30:27.39 [0]bridge=1;duty=500;freq=1341;ipa=232;vpa=9151;vpk=10108;vpa_level=9000;vin=12000
+
+17:30:27.42 ch:0d 03 01
+Rx: 03 01
+CE=1
+
+17:30:27.44 [0]bridge=1;duty=500;freq=1340;ipa=301;vpa=9139;vpk=10108;vpa_level=9000;vin=12000
+
+17:30:27.47 ch:0d 03 08
+Rx: 03 08
+CE=8
+
+17:30:27.50 [0]bridge=1;duty=500;freq=1332;ipa=325;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:27.53 ch:0d 03 13
+Rx: 03 13
+CE=19
+
+17:30:27.55 [0]bridge=1;duty=500;freq=1316;ipa=394;vpa=9145;vpk=10454;vpa_level=9000;vin=12000
+
+17:30:27.58 ch:0d 03 10
+Rx: 03 10
+CE=16
+
+17:30:27.61 [0]bridge=1;duty=500;freq=1300;ipa=397;vpa=9127;vpk=10771;vpa_level=9000;vin=12000
+
+17:30:27.64 ch:0d 03 06
+Rx: 03 06
+CE=6
+
+17:30:27.66 [0]bridge=1;duty=500;freq=1294;ipa=352;vpa=9139;vpk=10958;vpa_level=9000;vin=12000
+
+17:30:27.69 ch:0d 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:27.72 [0]bridge=1;duty=500;freq=1286;ipa=328;vpa=9145;vpk=11145;vpa_level=9000;vin=12000
+
+17:30:27.75 ch:0d 03 02
+Rx: 03 02
+CE=2
+
+17:30:27.77 [0]bridge=1;duty=500;freq=1284;ipa=330;vpa=9145;vpk=11174;vpa_level=9000;vin=12000
+
+17:30:27.81 ch:0d 03 02
+Rx: 03 02
+CE=2
+
+17:30:27.82 [0]bridge=1;duty=500;freq=1282;ipa=362;vpa=9145;vpk=11232;vpa_level=9000;vin=12000
+
+17:30:27.85 ch:0d 03 08
+Rx: 03 08
+CE=8
+
+17:30:27.90 <Temp>760 <Die>=45 gp=15 err=0
+[0]bridge=1;duty=500;freq=1274;ipa=418;vpa=9139;vpk=11289;vpa_level=9000;vin=12000
+
+17:30:27.92 ch:0d 03 04
+Rx: 03 04
+CE=4
+
+17:30:27.93 [0]bridge=1;duty=500;freq=1270;ipa=501;vpa=9139;vpk=11433;vpa_level=9000;vin=12000
+
+17:30:27.96 ch:0f 03 fb
+Rx: 03 FB
+CE=-5
+
+17:30:27.99 [0]bridge=1;duty=500;freq=1275;ipa=562;vpa=9139;vpk=11275;vpa_level=9000;vin=12000
+
+17:30:28.03 ch:0f 03 f7
+Rx: 03 F7
+CE=-9
+
+17:30:28.04 [0]bridge=1;duty=500;freq=1284;ipa=642;vpa=9133;vpk=11145;vpa_level=9000;vin=12000
+
+17:30:28.07 ch:0f 03 f0
+Rx: 03 F0
+CE=-16
+
+17:30:28.10 [0]bridge=1;duty=500;freq=1300;ipa=682;vpa=9139;vpk=10944;vpa_level=9000;vin=12000
+
+17:30:28.14 ch:0f 03 fa
+Rx: 03 FA
+CE=-6
+
+17:30:28.15 [0]bridge=1;duty=500;freq=1306;ipa=730;vpa=9139;vpk=11116;vpa_level=9000;vin=12000
+
+17:30:28.18 ch:01 03 02
+Rx: 03 02
+CE=2
+
+17:30:28.21 [0]bridge=1;duty=500;freq=1304;ipa=786;vpa=9133;vpk=11304;vpa_level=9000;vin=12000
+
+17:30:28.30 ch:03 03 10
+Rx: 03 10
+CE=16
+
+17:30:28.33 [0]bridge=1;duty=500;freq=1288;ipa=960;vpa=9127;vpk=11937;vpa_level=9000;vin=12000
+
+17:30:28.36 ch:01 03 0e
+Rx: 03 0E
+CE=14
+
+17:30:28.37 [0]bridge=1;duty=500;freq=1280;ipa=1053;vpa=9127;vpk=12312;vpa_level=9000;vin=12000
+
+17:30:28.47 ch:03 03 28
+Rx: 03 28
+CE=40
+
+17:30:28.48 [0]bridge=1;duty=500;freq=1240;ipa=1274;vpa=9127;vpk=13075;vpa_level=9000;vin=12000
+
+17:30:28.51 ch:02 03 08
+Rx: 03 08
+CE=8
+
+17:30:28.53 [0]bridge=1;duty=500;freq=1232;ipa=1338;vpa=9127;vpk=13492;vpa_level=9000;vin=12000
+
+17:30:28.69 ch:0b 03 13
+Rx: 03 13
+CE=19
+
+17:30:28.72 [0]bridge=1;duty=500;freq=1216;ipa=1506;vpa=9121;vpk=14054;vpa_level=9000;vin=12000
+
+17:30:28.81 ch:0f 31 02
+Rx: 31 02 5F 27
+Tx: 00
+
+17:30:28.85 RP=24359;RPpower=11150;Ipa=1504;Vpa=9121;Papower=13717;Vin=12000;Vpk=14054
+<Die>=56
+<Temp>759 <Die>=57 gp=15 err=0
+
+17:30:28.89 ch:0f 03 06
+Rx: 03 06
+CE=6
+
+17:30:28.92 [0]bridge=1;duty=500;freq=1210;ipa=1517;vpa=9121;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:28.95 ch:0f 03 02
+Rx: 03 02
+CE=2
+
+17:30:28.97 [0]bridge=1;duty=500;freq=1208;ipa=1525;vpa=9121;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:29.01 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.01 [0]bridge=1;duty=500;freq=1208;ipa=1525;vpa=9121;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:29.06 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.08 [0]bridge=1;duty=500;freq=1208;ipa=1528;vpa=9127;vpk=14256;vpa_level=9000;vin=12000
+
+17:30:29.12 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.12 [0]bridge=1;duty=500;freq=1208;ipa=1533;vpa=9127;vpk=14284;vpa_level=9000;vin=12000
+
+17:30:29.17 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.19 [0]bridge=1;duty=500;freq=1208;ipa=1525;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:29.23 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.25 [0]bridge=1;duty=500;freq=1208;ipa=1528;vpa=9127;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:29.28 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.31 [0]bridge=1;duty=500;freq=1208;ipa=1525;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:29.36 ch:0d 03 00
+Rx: 03 00
+CE=0
+[0]bridge=1;duty=500;freq=1208;ipa=1528;vpa=9127;vpk=14241;vpa_level=9000;vin=12000
+
+17:30:29.40 ch:09 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.41 [0]bridge=1;duty=500;freq=1208;ipa=1530;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:29.45 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.47 [0]bridge=1;duty=500;freq=1208;ipa=1528;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:29.50 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.53 [0]bridge=1;duty=500;freq=1208;ipa=1528;vpa=9127;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:29.56 st:1 m_st=1 P_in=13991
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.58 [0]bridge=1;duty=500;freq=1208;ipa=1533;vpa=9127;vpk=14284;vpa_level=9000;vin=12000
+
+17:30:29.61 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.63 [0]bridge=1;duty=500;freq=1208;ipa=1533;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:29.67 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.69 [0]bridge=1;duty=500;freq=1208;ipa=1530;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:29.72 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.75 [0]bridge=1;duty=500;freq=1208;ipa=1533;vpa=9127;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:29.78 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.80 [0]bridge=1;duty=500;freq=1208;ipa=1533;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:29.85 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.86 [0]bridge=1;duty=500;freq=1208;ipa=1533;vpa=9127;vpk=14241;vpa_level=9000;vin=12000
+
+17:30:29.90 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.93 [0]bridge=1;duty=500;freq=1208;ipa=1528;vpa=9121;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:29.95 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:29.96 [0]bridge=1;duty=500;freq=1208;ipa=1533;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:30.00 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.02 [0]bridge=1;duty=500;freq=1208;ipa=1533;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:30.07 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.08 [0]bridge=1;duty=500;freq=1208;ipa=1528;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:30.11 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.13 [0]bridge=1;duty=500;freq=1208;ipa=1536;vpa=9127;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:30.18 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.19 [0]bridge=1;duty=500;freq=1208;ipa=1536;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:30.22 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.24 [0]bridge=1;duty=500;freq=1208;ipa=1533;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:30.28 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.28 [0]bridge=1;duty=500;freq=1208;ipa=1528;vpa=9127;vpk=14241;vpa_level=9000;vin=12000
+
+17:30:30.33 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.36 [0]bridge=1;duty=500;freq=1208;ipa=1536;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:30.47 ch:0f 31 02
+Rx: 31 02 62 22
+Tx: 00
+
+17:30:30.47 RP=25122;RPpower=11499;Ipa=1533;Vpa=9127;Papower=13991;Vin=12000;Vpk=14169
+
+17:30:30.48 <Die>=63
+
+17:30:30.53 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.54 [0]bridge=1;duty=500;freq=1208;ipa=1536;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:30.59 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.61 [0]bridge=1;duty=500;freq=1208;ipa=1536;vpa=9127;vpk=14241;vpa_level=9000;vin=12000
+
+17:30:30.62 <Temp>757 <Die>=63 gp=15 err=0
+
+17:30:30.64 ch:0f 03 ff
+Rx: 03 FF
+CE=-1
+
+17:30:30.67 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:30.70 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.72 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:30.75 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.76 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9133;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:30.81 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.84 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:30.87 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.87 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9127;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:30.92 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:30.96 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:30.98 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.02 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:31.03 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.05 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:31.08 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.11 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:31.14 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.16 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:31.20 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.20 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:31.25 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.28 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:31.31 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.31 [0]bridge=1;duty=500;freq=1209;ipa=1525;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:31.36 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.39 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14227;vpa_level=9000;vin=12000
+
+17:30:31.42 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.42 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9127;vpk=14198;vpa_level=9000;vin=12000
+
+17:30:31.48 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.50 [0]bridge=1;duty=500;freq=1209;ipa=1528;vpa=9133;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:31.55 ch:0f 03 00
+Rx: 03 00
+CE=0
+[0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:31.58 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.60 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:31.64 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.64 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9133;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:31.69 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.72 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9127;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:31.75 ch:0b 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.75 [0]bridge=1;duty=500;freq=1209;ipa=1530;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:31.78 st:1 m_st=1 P_in=13964
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:31.80 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.81 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9127;vpk=14212;vpa_level=9000;vin=12000
+
+17:30:31.86 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.88 [0]bridge=1;duty=500;freq=1209;ipa=1533;vpa=9127;vpk=14184;vpa_level=9000;vin=12000
+
+17:30:31.91 ch:0f 03 ff
+Rx: 03 FF
+CE=-1
+
+17:30:31.92 [0]bridge=1;duty=500;freq=1210;ipa=1528;vpa=9127;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:31.97 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:31.99 [0]bridge=1;duty=500;freq=1210;ipa=1528;vpa=9127;vpk=14155;vpa_level=9000;vin=12000
+
+17:30:32.08 ch:0f 31 02
+Rx: 31 02 61 B7
+Tx: FF
+
+17:30:32.10 RP=25015;RPpower=11450;Ipa=1528;Vpa=9133;Papower=13955;Vin=12000;Vpk=14169
+
+17:30:32.13 <Die>=65
+
+17:30:32.18 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:32.19 ov:277,1528,13946---->
+[0]bridge=1;duty=500;freq=1290;ipa=213;vpa=9175;vpk=11174;vpa_level=9000;vin=12000
+
+17:30:32.30 ch:0d 31 00
+Rx: 31 00 0B C0
+
+17:30:32.30 cploss=-181,comp=1198
+RP=3008;RPpower=1376;Ipa=261;Vpa=9169;Papower=2393;Vin=12000;Vpk=11116
+
+17:30:32.33 <Die>=57
+
+17:30:32.36 ch:0d 03 fd
+Rx: 03 FD
+CE=-3
+
+17:30:32.38 [0]bridge=1;duty=500;freq=1293;ipa=272;vpa=9169;vpk=11073;vpa_level=9000;vin=12000
+
+17:30:32.40 <Temp>756 <Die>=56 gp=15 err=0
+
+17:30:32.54 ch:0d 03 fd
+Rx: 03 FD
+CE=-3
+
+17:30:32.56 [0]bridge=1;duty=500;freq=1296;ipa=269;vpa=9163;vpk=10972;vpa_level=9000;vin=12000
+
+17:30:32.71 ch:0d 03 fe
+Rx: 03 FE
+CE=-2
+
+17:30:32.72 [0]bridge=1;duty=500;freq=1298;ipa=272;vpa=9169;vpk=10929;vpa_level=9000;vin=12000
+
+17:30:32.88 ch:0d 03 ff
+Rx: 03 FF
+CE=-1
+
+17:30:32.91 [0]bridge=1;duty=500;freq=1299;ipa=274;vpa=9163;vpk=10900;vpa_level=9000;vin=12000
+
+17:30:33.07 ch:0d 03 ff
+Rx: 03 FF
+CE=-1
+
+17:30:33.08 [0]bridge=1;duty=500;freq=1300;ipa=269;vpa=9157;vpk=10886;vpa_level=9000;vin=12000
+
+17:30:33.24 ch:0d 03 fe
+Rx: 03 FE
+CE=-2
+
+17:30:33.25 [0]bridge=1;duty=500;freq=1302;ipa=266;vpa=9157;vpk=10872;vpa_level=9000;vin=12000
+
+17:30:33.27 <Temp>755 <Die>=51 gp=15 err=0
+
+17:30:33.41 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:33.42 [0]bridge=1;duty=500;freq=1302;ipa=264;vpa=9157;vpk=10872;vpa_level=9000;vin=12000
+
+17:30:33.58 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:33.60 [0]bridge=1;duty=500;freq=1302;ipa=266;vpa=9151;vpk=10872;vpa_level=9000;vin=12000
+
+17:30:33.75 ch:0d 03 00
+Rx: 03 00
+CE=0
+
+17:30:33.78 [0]bridge=1;duty=500;freq=1302;ipa=266;vpa=9151;vpk=10857;vpa_level=9000;vin=12000
+
+17:30:33.89 ch:0d 31 00
+Rx: 31 00 0F 4F
+cploss=-602,comp=1226
+
+17:30:33.91 RP=3919;RPpower=1793;Ipa=264;Vpa=9157;Papower=2417;Vin=12000;Vpk=10872
+<Die>=49
+st:1 m_st=1 P_in=2526
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:33.96 ch:0d 03 dd
+Rx: 03 DD
+CE=-35
+
+17:30:33.97 [0]bridge=1;duty=500;freq=1334;ipa=242;vpa=9163;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:34.03 ch:0d 03 e6
+Rx: 03 E6
+CE=-26
+
+17:30:34.07 [0]bridge=1;duty=500;freq=1358;ipa=237;vpa=9163;vpk=9964;vpa_level=9000;vin=12000
+
+17:30:34.13 ch:0d 03 eb
+Rx: 03 EB
+CE=-21
+
+17:30:34.15 [0]bridge=1;duty=500;freq=1374;ipa=232;vpa=9175;vpk=9849;vpa_level=9000;vin=12000
+
+17:30:34.21 ch:0d 03 ef
+Rx: 03 EF
+CE=-17
+
+17:30:34.24 [0]bridge=1;duty=500;freq=1390;ipa=224;vpa=9145;vpk=9648;vpa_level=9000;vin=12000
+
+17:30:34.30 ch:0c 03 f1
+Rx: 03 F1
+CE=-15
+
+17:30:34.32 [0]bridge=1;duty=500;freq=1398;ipa=221;vpa=9169;vpk=9590;vpa_level=9000;vin=12000
+
+17:30:34.38 ch:0d 03 f2
+Rx: 03 F2
+CE=-14
+
+17:30:34.41 [0]bridge=1;duty=500;freq=1406;ipa=226;vpa=9169;vpk=9475;vpa_level=9000;vin=12000
+
+17:30:34.48 ch:0c 03 f6
+Rx: 03 F6
+CE=-10
+
+17:30:34.49 [0]bridge=1;duty=500;freq=1414;ipa=226;vpa=9163;vpk=9403;vpa_level=9000;vin=12000
+
+17:30:34.65 ch:0f 03 09
+Rx: 03 09
+CE=9
+
+17:30:34.67 [0]bridge=1;duty=500;freq=1405;ipa=634;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:34.73 ch:0f 03 09
+Rx: 03 09
+CE=9
+
+17:30:34.76 [0]bridge=1;duty=500;freq=1396;ipa=653;vpa=9139;vpk=10252;vpa_level=9000;vin=12000
+
+17:30:34.82 ch:0b 03 08
+Rx: 03 08
+CE=8
+
+17:30:34.84 [0]bridge=1;duty=500;freq=1388;ipa=730;vpa=9133;vpk=10555;vpa_level=9000;vin=12000
+
+17:30:34.90 ch:03 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:34.93 <Temp>755 <Die>=49 gp=15 err=0
+
+17:30:34.95 [0]bridge=1;duty=500;freq=1380;ipa=746;vpa=9139;vpk=10713;vpa_level=9000;vin=12000
+
+17:30:34.99 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:35.02 [0]bridge=1;duty=500;freq=1372;ipa=794;vpa=9127;vpk=10886;vpa_level=9000;vin=12000
+
+17:30:35.07 ch:0f 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:35.10 [0]bridge=1;duty=500;freq=1364;ipa=813;vpa=9145;vpk=11016;vpa_level=9000;vin=12000
+
+17:30:35.16 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:35.20 [0]bridge=1;duty=500;freq=1356;ipa=842;vpa=9133;vpk=11188;vpa_level=9000;vin=12000
+
+17:30:35.24 ch:0f 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:35.28 [0]bridge=1;duty=500;freq=1348;ipa=869;vpa=9139;vpk=11304;vpa_level=9000;vin=12000
+
+17:30:35.34 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:35.35 [0]bridge=1;duty=500;freq=1340;ipa=893;vpa=9133;vpk=11419;vpa_level=9000;vin=12000
+
+17:30:35.46 ch:0f 31 00
+Rx: 31 00 3E D9
+cploss=-1025,comp=1816
+
+17:30:35.46 RP=16089;RPpower=7364;Ipa=893;Vpa=9133;Papower=8155;Vin=12000;Vpk=11404
+
+17:30:35.50 <Die>=52
+
+17:30:35.53 ch:0f 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:35.56 [0]bridge=1;duty=500;freq=1332;ipa=906;vpa=9139;vpk=11620;vpa_level=9000;vin=12000
+
+17:30:35.62 ch:0f 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:35.64 [0]bridge=1;duty=500;freq=1324;ipa=941;vpa=9133;vpk=11736;vpa_level=9000;vin=12000
+
+17:30:35.70 ch:0f 03 0a
+Rx: 03 0A
+CE=10
+
+17:30:35.73 [0]bridge=1;duty=500;freq=1316;ipa=976;vpa=9139;vpk=11908;vpa_level=9000;vin=12000
+
+17:30:35.78 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:35.81 [0]bridge=1;duty=500;freq=1308;ipa=1010;vpa=9139;vpk=12024;vpa_level=9000;vin=12000
+
+17:30:35.87 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:35.90 [0]bridge=1;duty=500;freq=1300;ipa=1058;vpa=9133;vpk=12196;vpa_level=9000;vin=12000
+
+17:30:35.95 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:35.98 [0]bridge=1;duty=500;freq=1292;ipa=1090;vpa=9139;vpk=12456;vpa_level=9000;vin=12000
+
+17:30:36.04 ch:0f 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:36.08 [0]bridge=1;duty=500;freq=1284;ipa=1133;vpa=9133;vpk=12585;vpa_level=9000;vin=12000
+
+17:30:36.11 st:1 m_st=1 P_in=9936
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:36.12 ch:0f 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:36.15 [0]bridge=1;duty=500;freq=1276;ipa=1184;vpa=9133;vpk=12902;vpa_level=9000;vin=12000
+
+17:30:36.22 ch:0f 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:36.23 [0]bridge=1;duty=500;freq=1268;ipa=1229;vpa=9133;vpk=13118;vpa_level=9000;vin=12000
+
+17:30:36.31 ch:0f 03 0d
+Rx: 03 0D
+CE=13
+
+17:30:36.33 [0]bridge=1;duty=500;freq=1260;ipa=1285;vpa=9127;vpk=13406;vpa_level=9000;vin=12000
+
+17:30:36.39 ch:0f 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:36.41 [0]bridge=1;duty=500;freq=1252;ipa=1314;vpa=9127;vpk=13665;vpa_level=9000;vin=12000
+
+17:30:36.47 ch:0f 03 0d
+Rx: 03 0D
+CE=13
+
+17:30:36.50 [0]bridge=1;duty=500;freq=1244;ipa=1424;vpa=9127;vpk=13896;vpa_level=9000;vin=12000
+
+17:30:36.56 ch:0f 03 0d
+Rx: 03 0D
+CE=13
+
+17:30:36.58 [0]bridge=1;duty=500;freq=1236;ipa=1482;vpa=9127;vpk=14169;vpa_level=9000;vin=12000
+
+17:30:36.62 exp: 54
+
+17:30:36.66 Cnt:21;2948
+<Temp>753 <Die>=56 gp=15 err=0
+
+17:30:36.72 Cnt:21;2918
+
+17:30:36.83 Cnt:21;2920
+
+17:30:36.92 Cnt:21;2920
+
+17:30:36.97 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9199,IPA=42,vpalevel=9000
+
+17:30:36.99 <Die>=45
+
+17:30:37.02 ch:0f 01 99
+coil_ss[0]=153
+
+17:30:37.14 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9193,IPA=41,vpalevel=9000
+
+17:30:37.16 <Die>=43
+
+17:30:37.20 ch:0f 01 99
+SSP=153
+
+17:30:37.27 ch:05 71 12
+Rx: 71 12 01 05 64 00 00 00
+
+17:30:37.32 ch:07 51 0a
+Rx: 51 0A 00 00 82 80
+Tx: FF
+
+17:30:37.39 ch:0f 22 00
+Rx: 22 00 32
+qr:0, qm:18, q:16
+Tx: FF
+
+17:30:37.43 <Temp>754 <Die>=42 gp=5 err=0
+
+17:30:37.47 ch:0f 07 30
+Rx: 07 30
+Tx: 30 21 00 18
+
+17:30:37.69 ch:0f 07 30
+Rx: 07 30
+Tx: 30 21 00 18
+
+17:30:37.94 ch:0f 01 74
+Rx: 01 74
+
+17:30:37.94 exp: 14
+Cnt:21;2922
+
+17:30:38.03 Cnt:21;2922
+
+17:30:38.14 Cnt:21;2923
+
+17:30:38.23 st:0 m_st=1 P_in=0
+POW:15 lim:22 cmd:0x0 load:0x0 fo:0
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:38.25 Cnt:21;2922
+
+17:30:38.34 Cnt:21;2922
+
+17:30:38.44 Cnt:21;2922
+
+17:30:38.55 Cnt:21;2922
+
+17:30:38.66 Cnt:21;2920
+
+17:30:38.67 <Temp>755 <Die>=38 gp=5 err=0
+
+17:30:38.75 Cnt:21;2921
+
+17:30:38.86 Cnt:21;2923
+
+17:30:38.90 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9193,IPA=41,vpalevel=9000
+
+17:30:38.92 <Die>=37
+
+17:30:38.95 ch:0f 01 99
+coil_ss[0]=153
+
+17:30:39.08 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9193,IPA=40,vpalevel=9000
+
+17:30:39.08 <Die>=38
+
+17:30:39.13 ch:0f 01 99
+SSP=153
+
+17:30:39.19 ch:0d 71 12
+Rx: 71 12 01 05 64 00 00 00
+
+17:30:39.24 ch:0d 51 0a
+Rx: 51 0A 00 00 82 00
+
+17:30:39.27 ch:0d 03 22
+Rx: 03 22
+CE=34
+RX:0 
+
+17:30:39.30 [0]bridge=0;duty=482;freq=1460;ipa=62;vpa=9151;vpk=4550;vpa_level=9000;vin=12000
+
+17:30:39.36 ch:0d 03 43
+Rx: 03 43
+CE=67
+
+17:30:39.38 [0]bridge=0;duty=500;freq=1414;ipa=65;vpa=9145;vpk=4680;vpa_level=9000;vin=12000
+
+17:30:39.45 ch:0d 03 41
+Rx: 03 41
+CE=65
+
+17:30:39.48 [0]bridge=0;duty=500;freq=1350;ipa=72;vpa=9169;vpk=5083;vpa_level=9000;vin=12000
+
+17:30:39.54 ch:0d 03 3c
+Rx: 03 3C
+CE=60
+
+17:30:39.55 [0]bridge=0;duty=500;freq=1294;ipa=78;vpa=9151;vpk=5673;vpa_level=9000;vin=12000
+
+17:30:39.61 ch:0d 03 36
+Rx: 03 36
+CE=54
+
+17:30:39.64 [0]bridge=0;duty=500;freq=1246;ipa=90;vpa=9151;vpk=6148;vpa_level=9000;vin=12000
+
+17:30:39.71 ch:0d 03 2f
+Rx: 03 2F
+CE=47
+
+17:30:39.74 [0]bridge=0;duty=500;freq=1206;ipa=185;vpa=9151;vpk=6667;vpa_level=9000;vin=12000
+
+17:30:39.80 ch:0d 03 2f
+Rx: 03 2F
+CE=47
+
+17:30:39.82 [0]bridge=0;duty=500;freq=1166;ipa=204;vpa=9151;vpk=7200;vpa_level=9000;vin=12000
+
+17:30:39.89 ch:0d 03 27
+Rx: 03 27
+CE=39
+
+17:30:39.91 [0]bridge=0;duty=500;freq=1134;ipa=161;vpa=9145;vpk=7473;vpa_level=9000;vin=12000
+
+17:30:39.99 ch:0d 03 1d
+Rx: 03 1D
+CE=29
+
+17:30:40.01 [0]bridge=0;duty=500;freq=1110;ipa=174;vpa=9151;vpk=7891;vpa_level=9000;vin=12000
+
+17:30:40.07 ch:0d 03 15
+Rx: 03 15
+CE=21
+
+17:30:40.09 [0]bridge=0;duty=500;freq=1110;ipa=221;vpa=9157;vpk=7934;vpa_level=9000;vin=12000
+
+17:30:40.10 <Temp>754 <Die>=40 gp=5 err=0
+
+17:30:40.15 ch:0d 03 14
+Rx: 03 14
+CE=20
+
+17:30:40.18 [0]bridge=0;duty=500;freq=1110;ipa=350;vpa=9145;vpk=8323;vpa_level=9000;vin=12000
+
+17:30:40.24 ch:0d 03 fe
+Rx: 03 FE
+CE=-2
+
+17:30:40.26 [0]bridge=0;duty=500;freq=1112;ipa=389;vpa=9145;vpk=8395;vpa_level=9000;vin=12000
+
+17:30:40.37 st:1 m_st=1 P_in=3529
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:40.41 ch:0f 03 f0
+Rx: 03 F0
+CE=-16
+
+17:30:40.43 [0]bridge=0;duty=500;freq=1128;ipa=366;vpa=9145;vpk=8107;vpa_level=9000;vin=12000
+
+17:30:40.51 ch:0f 03 f5
+Rx: 03 F5
+CE=-11
+
+17:30:40.54 [0]bridge=0;duty=500;freq=1136;ipa=356;vpa=9139;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:40.59 ch:0f 03 f6
+Rx: 03 F6
+CE=-10
+
+17:30:40.60 [0]bridge=0;duty=500;freq=1144;ipa=345;vpa=9145;vpk=7862;vpa_level=9000;vin=12000
+
+17:30:40.67 ch:0f 03 f8
+Rx: 03 F8
+CE=-8
+
+17:30:40.70 [0]bridge=0;duty=500;freq=1152;ipa=337;vpa=9145;vpk=7761;vpa_level=9000;vin=12000
+
+17:30:40.79 ch:0f 04 43
+Rx: 04 43
+cploss=-782,comp=1173
+
+17:30:40.81 RP=67;RPpower=2617;Ipa=329;Vpa=9145;Papower=3008;Vin=12000;Vpk=7718
+<Die>=41
+
+17:30:40.85 ch:0f 03 fa
+Rx: 03 FA
+CE=-6
+
+17:30:40.88 [0]bridge=0;duty=500;freq=1158;ipa=313;vpa=9145;vpk=7632;vpa_level=9000;vin=12000
+<Temp>754 <Die>=41 gp=5 err=0
+
+17:30:40.93 ch:0f 03 03
+Rx: 03 03
+CE=3
+
+17:30:40.96 [0]bridge=0;duty=500;freq=1155;ipa=384;vpa=9139;vpk=8006;vpa_level=9000;vin=12000
+
+17:30:41.11 ch:0f 03 02
+Rx: 03 02
+CE=2
+
+17:30:41.14 [0]bridge=0;duty=500;freq=1153;ipa=384;vpa=9145;vpk=7992;vpa_level=9000;vin=12000
+
+17:30:41.29 ch:0f 03 00
+Rx: 03 00
+CE=0
+
+17:30:41.31 [0]bridge=0;duty=500;freq=1153;ipa=376;vpa=9145;vpk=7948;vpa_level=9000;vin=12000
+
+17:30:41.46 ch:02 03 0b
+Rx: 03 0B
+CE=11
+
+17:30:41.50 [0]bridge=0;duty=500;freq=1145;ipa=450;vpa=9139;vpk=8424;vpa_level=9000;vin=12000
+
+17:30:41.56 ch:02 03 03
+Rx: 03 03
+CE=3
+
+17:30:41.58 [0]bridge=0;duty=500;freq=1142;ipa=458;vpa=9145;vpk=8424;vpa_level=9000;vin=12000
+
+17:30:41.73 ch:03 03 01
+Rx: 03 01
+CE=1
+
+17:30:41.74 [0]bridge=0;duty=500;freq=1141;ipa=460;vpa=9145;vpk=8481;vpa_level=9000;vin=12000
+
+17:30:41.90 ch:03 03 01
+Rx: 03 01
+CE=1
+
+17:30:41.91 [0]bridge=0;duty=500;freq=1140;ipa=458;vpa=9145;vpk=8467;vpa_level=9000;vin=12000
+
+17:30:42.09 ch:0f 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:42.11 [0]bridge=0;duty=500;freq=1132;ipa=540;vpa=9139;vpk=9028;vpa_level=9000;vin=12000
+
+17:30:42.17 ch:02 03 07
+Rx: 03 07
+CE=7
+
+17:30:42.18 [0]bridge=0;duty=500;freq=1125;ipa=550;vpa=9139;vpk=9115;vpa_level=9000;vin=12000
+
+17:30:42.24 ch:02 03 03
+Rx: 03 03
+CE=3
+
+17:30:42.27 [0]bridge=0;duty=500;freq=1122;ipa=554;vpa=9139;vpk=9158;vpa_level=9000;vin=12000
+
+17:30:42.37 ch:03 04 83
+Rx: 04 83
+cploss=-1526,comp=1472
+
+17:30:42.40 RP=131;RPpower=5117;Ipa=554;Vpa=9139;Papower=5063;Vin=12000;Vpk=9158
+<Die>=44
+
+17:30:42.46 <Temp>754 <Die>=44 gp=5 err=0
+ch:0a 03 02
+Rx: 03 02
+CE=2
+[0]bridge=0;duty=500;freq=1120;ipa=552;vpa=9139;vpk=9158;vpa_level=9000;vin=12000
+
+17:30:42.51 st:1 m_st=1 P_in=5373
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:42.61 ch:0a 03 0c
+Rx: 03 0C
+CE=12
+
+17:30:42.64 [0]bridge=0;duty=500;freq=1112;ipa=638;vpa=9139;vpk=9691;vpa_level=9000;vin=12000
+
+17:30:42.70 ch:02 03 07
+Rx: 03 07
+CE=7
+
+17:30:42.71 [0]bridge=0;duty=500;freq=1110;ipa=640;vpa=9139;vpk=9734;vpa_level=9000;vin=12000
+
+17:30:42.78 ch:02 03 06
+Rx: 03 06
+CE=6
+
+17:30:42.79 [0]bridge=0;duty=500;freq=1110;ipa=642;vpa=9133;vpk=9763;vpa_level=9000;vin=12000
+
+17:30:42.96 ch:02 03 06
+Rx: 03 06
+CE=6
+
+17:30:42.98 [0]bridge=0;duty=500;freq=1110;ipa=642;vpa=9139;vpk=9763;vpa_level=9000;vin=12000
+
+17:30:43.14 ch:02 03 06
+Rx: 03 06
+CE=6
+
+17:30:43.16 [0]bridge=0;duty=500;freq=1110;ipa=644;vpa=9139;vpk=9748;vpa_level=9000;vin=12000
+
+17:30:43.31 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:43.33 [0]bridge=0;duty=500;freq=1110;ipa=716;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:43.39 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:43.42 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9133;vpk=10152;vpa_level=9000;vin=12000
+
+17:30:43.48 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:43.50 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:43.56 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:43.59 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:43.65 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:43.68 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:30:43.73 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:43.77 [0]bridge=0;duty=500;freq=1110;ipa=777;vpa=9139;vpk=10684;vpa_level=9000;vin=12000
+
+17:30:43.83 ch:02 03 1f
+Rx: 03 1F
+CE=31
+
+17:30:43.84 [0]bridge=0;duty=500;freq=1110;ipa=781;vpa=9139;vpk=10627;vpa_level=9000;vin=12000
+
+17:30:43.94 ch:02 04 9c
+Rx: 04 9C
+cploss=-1194,comp=1617
+
+17:30:43.95 RP=156;RPpower=6093;Ipa=713;Vpa=9139;Papower=6516;Vin=12000;Vpk=10166
+
+17:30:43.95 <Die>=47
+
+17:30:44.00 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:44.03 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:30:44.06 <Temp>754 <Die>=47 gp=5 err=0
+
+17:30:44.09 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:44.11 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:44.17 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:44.21 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:44.27 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:44.28 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:44.34 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:44.38 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:44.44 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:44.61 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:44.70 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+st:1 m_st=1 P_in=6479
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:44.72 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:44.78 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:44.81 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:30:44.86 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:44.89 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:44.95 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:44.98 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:45.01 <Temp>754 <Die>=48 gp=5 err=0
+
+17:30:45.03 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:45.06 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:45.12 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:45.15 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:45.20 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:45.23 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:45.30 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:45.31 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:45.37 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:45.41 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:45.50 ch:02 04 9b
+Rx: 04 9B
+
+17:30:45.51 cploss=-1180,comp=1614
+RP=155;RPpower=6054;Ipa=710;Vpa=9139;Papower=6488;Vin=12000;Vpk=10195
+<Die>=48
+
+17:30:45.56 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:45.59 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:45.64 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:45.69 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:45.73 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:45.76 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:45.83 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:45.86 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:45.91 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:45.94 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:30:45.99 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.02 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:46.08 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.09 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:46.16 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.19 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:30:46.25 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.27 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:46.34 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.37 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:46.43 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.46 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:46.50 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.53 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10166;vpa_level=9000;vin=12000
+
+17:30:46.60 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.61 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:46.68 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.71 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:46.72 <Temp>753 <Die>=48 gp=5 err=0
+
+17:30:46.77 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:46.78 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:46.86 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.87 st:1 m_st=1 P_in=6479
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:46.90 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:46.94 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:46.96 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:47.05 ch:02 04 9b
+Rx: 04 9B
+cploss=-1189,comp=1614
+
+17:30:47.08 RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10195
+<Die>=48
+
+17:30:47.11 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:47.15 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:30:47.21 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:47.24 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:47.29 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:47.32 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:47.38 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:47.41 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:47.46 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:47.49 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:47.55 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:47.57 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:47.63 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:47.66 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:47.73 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:47.74 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:47.80 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:47.83 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:47.90 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:47.92 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:47.98 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:48.01 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:48.07 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:48.09 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10152;vpa_level=9000;vin=12000
+
+17:30:48.15 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:48.18 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:48.24 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:48.26 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:48.32 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:48.35 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:48.42 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:48.43 <Temp>753 <Die>=48 gp=5 err=0
+
+17:30:48.49 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:48.50 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:48.52 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:48.61 ch:02 04 9b
+Rx: 04 9B
+
+17:30:48.63 cploss=-1189,comp=1614
+RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10180
+<Die>=48
+
+17:30:48.68 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:48.70 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:48.76 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:48.79 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:48.85 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:48.87 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:48.94 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:48.96 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:49.03 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:49.04 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:49.06 st:1 m_st=1 P_in=6390
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:49.11 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:49.13 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:49.20 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:49.22 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:49.28 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:49.30 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:49.36 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:49.40 <Temp>753 <Die>=48 gp=5 err=0
+[0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:49.45 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:49.48 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10094;vpa_level=9000;vin=12000
+
+17:30:49.54 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:49.58 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:49.62 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:49.64 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:49.71 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:49.72 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:49.79 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:49.82 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:49.88 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:49.91 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:49.96 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:49.99 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:50.06 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:50.08 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:50.16 ch:02 04 9b
+Rx: 04 9B
+cploss=-1189,comp=1614
+
+17:30:50.19 RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10180
+<Die>=48
+
+17:30:50.24 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:50.26 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:50.32 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:50.34 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:50.41 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:50.42 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:50.49 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:50.51 [0]bridge=0;duty=500;freq=1110;ipa=714;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:50.58 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:50.61 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:50.66 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:50.68 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:50.76 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:50.78 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:50.84 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:50.86 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:50.93 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:50.94 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:30:51.01 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:51.03 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:51.08 <Temp>753 <Die>=48 gp=5 err=0
+
+17:30:51.10 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:51.12 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:51.18 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:51.21 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:51.23 st:1 m_st=1 P_in=6479
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:51.26 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:51.30 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10166;vpa_level=9000;vin=12000
+
+17:30:51.36 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:51.38 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:51.44 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:51.46 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:51.53 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:51.54 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:51.61 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:51.64 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:51.73 ch:02 04 9b
+Rx: 04 9B
+cploss=-1162,comp=1614
+
+17:30:51.74 RP=155;RPpower=6054;Ipa=712;Vpa=9139;Papower=6506;Vin=12000;Vpk=10180
+<Die>=48
+
+17:30:51.80 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:51.81 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:51.87 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:51.90 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:51.97 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:51.98 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:52.04 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:52.07 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:30:52.13 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:52.16 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10051;vpa_level=9000;vin=12000
+
+17:30:52.22 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:52.25 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:52.30 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:52.33 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10252;vpa_level=9000;vin=12000
+
+17:30:52.38 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:52.41 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:52.48 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:52.50 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:52.57 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:52.58 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9133;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:52.65 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:52.67 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:52.73 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:52.77 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10152;vpa_level=9000;vin=12000
+
+17:30:52.78 <Temp>752 <Die>=48 gp=5 err=0
+
+17:30:52.81 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:52.85 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:52.90 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:52.93 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:53.00 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:53.01 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:53.08 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:53.10 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:53.17 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:53.35 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+ch:02 04 9b
+Rx: 04 9B
+cploss=-1180,comp=1614
+RP=155;RPpower=6054;Ipa=710;Vpa=9139;Papower=6488;Vin=12000;Vpk=10195
+<Die>=48
+
+17:30:53.38 ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:53.42 st:1 m_st=1 P_in=6511
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:30:53.43 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:53.46 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:53.52 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:53.55 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:53.60 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:53.63 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:53.69 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:53.72 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:53.75 <Temp>751 <Die>=48 gp=5 err=0
+
+17:30:53.78 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:53.80 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:53.86 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:53.89 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:53.95 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:53.97 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:54.03 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:54.06 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:54.12 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:54.15 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:54.20 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:54.23 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:54.30 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:54.32 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:54.38 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:54.40 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:54.46 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:54.49 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:54.55 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:54.57 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:54.63 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:54.66 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:54.72 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:54.74 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:54.85 ch:02 04 9b
+Rx: 04 9B
+cploss=-1189,comp=1614
+
+17:30:54.86 RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10180
+<Die>=48
+
+17:30:54.90 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:54.93 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:54.99 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.01 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:55.07 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.10 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:55.16 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.18 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:55.24 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.27 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:55.34 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.36 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:55.43 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.44 <Temp>751 <Die>=48 gp=5 err=0
+
+17:30:55.44 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:55.50 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.53 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:55.60 st:1 m_st=1 P_in=6492
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.61 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:55.68 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.71 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:55.77 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.78 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:55.85 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:55.88 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:55.94 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:55.96 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:56.02 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.04 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:56.11 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.13 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9145;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:56.19 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.22 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:56.27 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.30 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:56.40 ch:02 04 9b
+Rx: 04 9B
+cploss=-1189,comp=1614
+
+17:30:56.42 RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10180
+<Die>=48
+
+17:30:56.46 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.48 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:56.55 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.57 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:56.63 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.65 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:56.73 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.74 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9145;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:56.80 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.84 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:56.90 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.93 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:56.98 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:56.99 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:57.06 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:57.09 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:57.15 <Temp>750 <Die>=48 gp=5 err=0
+
+17:30:57.17 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:57.18 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:57.23 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:57.26 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:57.32 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:57.34 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:57.40 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:57.43 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:57.50 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:57.51 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9145;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:57.57 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:57.60 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:57.67 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:57.82 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+ch:02 03 12
+Rx: 03 12
+CE=18
+st:1 m_st=1 P_in=6506
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+[0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:57.84 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:57.85 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:57.95 ch:02 04 9b
+Rx: 04 9B
+cploss=-1191,comp=1616
+
+17:30:57.98 RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10224
+<Die>=48
+
+17:30:58.02 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.06 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:58.11 <Temp>750 <Die>=48 gp=5 err=0
+
+17:30:58.12 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.14 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:58.19 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.22 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:58.28 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.29 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:58.36 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.39 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:58.45 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.47 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:58.54 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.57 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:58.63 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.64 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:58.70 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.73 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:58.80 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.81 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:58.87 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:58.92 [0]bridge=0;duty=500;freq=1110;ipa=714;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:58.97 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:59.00 [0]bridge=0;duty=500;freq=1110;ipa=714;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:59.06 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:59.08 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:59.14 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:59.17 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:59.21 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:59.26 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:59.31 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:59.34 [0]bridge=0;duty=500;freq=1110;ipa=714;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:59.39 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:59.42 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:30:59.51 ch:02 04 9b
+Rx: 04 9B
+cploss=-1181,comp=1615
+
+17:30:59.54 RP=155;RPpower=6054;Ipa=710;Vpa=9139;Papower=6488;Vin=12000;Vpk=10209
+<Die>=48
+
+17:30:59.58 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:59.61 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:30:59.65 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:59.69 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:30:59.75 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:59.78 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:30:59.81 <Temp>750 <Die>=48 gp=5 err=0
+
+17:30:59.83 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:30:59.86 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:30:59.92 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:30:59.95 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+st:1 m_st=1 P_in=6488
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:00.00 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.03 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:00.10 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.12 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:00.17 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:00.20 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:00.26 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.28 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:00.34 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.37 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:00.44 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.45 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:00.51 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.56 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:00.61 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.64 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:00.69 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.72 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:00.78 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.80 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:00.86 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.91 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:00.95 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:00.97 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:01.06 ch:02 04 9b
+Rx: 04 9B
+cploss=-1181,comp=1615
+
+17:31:01.10 RP=155;RPpower=6054;Ipa=710;Vpa=9139;Papower=6488;Vin=12000;Vpk=10209
+<Die>=48
+
+17:31:01.13 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:01.16 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:01.22 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:01.24 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:01.30 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:01.33 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:01.40 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:01.41 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:01.47 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:01.52 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+<Temp>748 <Die>=48 gp=5 err=0
+
+17:31:01.57 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:01.60 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:01.65 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:01.68 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:01.74 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:01.77 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:01.82 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:01.85 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:01.91 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:01.93 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:01.99 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:02.02 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:02.08 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:02.10 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:02.13 st:1 m_st=1 P_in=6479
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:02.16 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:02.19 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:02.26 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:02.29 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:02.34 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:02.35 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:02.41 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:02.45 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:02.46 <Temp>748 <Die>=48 gp=5 err=0
+
+17:31:02.51 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:02.54 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:02.62 ch:02 04 9b
+Rx: 04 9B
+cploss=-1215,comp=1613
+
+17:31:02.66 RP=155;RPpower=6054;Ipa=706;Vpa=9139;Papower=6452;Vin=12000;Vpk=10166
+<Die>=48
+
+17:31:02.70 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:02.73 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:02.78 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:02.82 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:02.86 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:02.89 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:02.94 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:02.97 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:03.03 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:03.07 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:03.11 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:03.14 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:03.21 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:03.22 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:03.30 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:03.32 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:03.38 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:03.41 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:03.46 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:03.49 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:03.55 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:03.58 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9133;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:03.63 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:03.66 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:03.72 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:03.76 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:03.81 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:03.85 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:03.90 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:03.93 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:03.98 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:04.01 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:04.07 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:04.10 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:04.16 <Temp>748 <Die>=48 gp=5 err=0
+
+17:31:04.20 ch:02 04 9b
+Rx: 04 9B
+cploss=-1199,comp=1615
+RP=155;RPpower=6054;Ipa=708;Vpa=9139;Papower=6470;Vin=12000;Vpk=10209
+
+17:31:04.23 <Die>=48
+
+17:31:04.26 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:04.29 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:04.32 st:1 m_st=1 P_in=6484
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:04.35 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:04.38 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:04.42 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:04.45 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:04.51 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:04.52 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:04.59 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:04.62 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:04.68 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:04.91 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:04.93 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:04.96 [0]bridge=0;duty=500;freq=1110;ipa=714;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:05.03 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:05.04 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:05.11 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:05.14 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:05.20 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:05.23 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:05.28 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:05.31 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:05.36 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:05.39 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:05.46 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:05.48 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:05.53 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:05.59 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:05.62 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:05.65 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:05.73 ch:02 04 9b
+Rx: 04 9B
+cploss=-1162,comp=1614
+
+17:31:05.76 RP=155;RPpower=6054;Ipa=712;Vpa=9139;Papower=6506;Vin=12000;Vpk=10180
+<Die>=48
+
+17:31:05.81 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:05.83 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:05.87 <Temp>747 <Die>=48 gp=5 err=0
+
+17:31:05.90 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:05.92 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:05.98 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:05.99 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:06.06 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:06.09 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:06.15 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:06.17 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:06.23 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:06.26 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:06.32 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:06.34 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9133;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:06.40 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:06.43 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9133;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:06.48 st:1 m_st=1 P_in=6485
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:06.50 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:06.53 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:06.57 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:06.60 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:06.67 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:06.68 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:06.75 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:06.78 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:06.82 <Temp>747 <Die>=48 gp=5 err=0
+
+17:31:06.85 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:06.87 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:06.92 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:06.95 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:07.01 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:07.04 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:07.09 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:07.12 [0]bridge=0;duty=500;freq=1110;ipa=702;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:07.19 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:07.20 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:07.29 ch:02 04 9b
+Rx: 04 9B
+cploss=-1192,comp=1613
+
+17:31:07.33 RP=155;RPpower=6054;Ipa=709;Vpa=9133;Papower=6475;Vin=12000;Vpk=10166
+<Die>=48
+
+17:31:07.36 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:07.39 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:07.45 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:07.48 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:07.54 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:07.56 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:07.61 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:07.64 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:07.70 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:07.73 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:07.78 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:07.81 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:07.88 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:07.91 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:07.97 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:07.98 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:08.05 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:08.08 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:08.13 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:08.16 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:08.22 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:08.24 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:08.30 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:08.33 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:08.39 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:08.42 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:08.47 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:08.50 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:08.53 <Temp>746 <Die>=48 gp=5 err=0
+
+17:31:08.56 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:08.61 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:08.65 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:08.67 st:1 m_st=1 P_in=6475
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:08.68 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:08.73 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:08.76 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:08.86 ch:02 04 9b
+Rx: 04 9B
+
+17:31:08.87 cploss=-1190,comp=1615
+RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10209
+<Die>=48
+
+17:31:08.92 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:08.93 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:09.00 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.03 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:09.09 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.12 [0]bridge=0;duty=500;freq=1110;ipa=704;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:09.17 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.20 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:09.27 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.28 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:09.34 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:09.38 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:09.44 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.45 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:09.52 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.55 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:09.61 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.63 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:09.70 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.71 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:09.77 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.80 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:09.87 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.88 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:09.95 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:09.98 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:10.04 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:10.05 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:10.12 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:10.15 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:10.21 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:10.24 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:10.25 <Temp>745 <Die>=48 gp=5 err=0
+
+17:31:10.29 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:10.32 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:10.41 ch:02 04 9b
+Rx: 04 9B
+cploss=-1204,comp=1616
+
+17:31:10.44 RP=155;RPpower=6054;Ipa=708;Vpa=9133;Papower=6466;Vin=12000;Vpk=10224
+<Die>=48
+
+17:31:10.47 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:10.50 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:10.57 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:10.58 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:10.64 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:10.68 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:10.74 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:10.76 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:10.82 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:10.83 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9133;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:10.87 st:1 m_st=1 P_in=6506
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:10.90 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:10.93 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:10.99 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.02 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:11.07 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.10 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:11.16 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.18 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:11.21 <Temp>746 <Die>=48 gp=5 err=0
+
+17:31:11.25 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.28 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:11.34 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.35 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:11.41 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.45 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:11.51 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.52 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9145;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:11.59 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.63 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:11.68 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.70 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:11.77 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.79 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:11.85 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:11.87 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:11.96 ch:02 04 9b
+Rx: 04 9B
+cploss=-1155,comp=1617
+
+17:31:11.99 RP=155;RPpower=6054;Ipa=713;Vpa=9139;Papower=6516;Vin=12000;Vpk=10238
+<Die>=48
+
+17:31:12.02 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:12.06 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:12.12 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:12.15 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:12.20 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:12.23 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:12.30 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:12.32 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:12.37 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:12.40 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9133;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:12.47 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:12.48 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:12.54 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:12.57 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:12.64 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:12.65 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=9950;vpa_level=9000;vin=12000
+
+17:31:12.72 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:12.75 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10252;vpa_level=9000;vin=12000
+
+17:31:12.81 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:12.84 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:12.88 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:12.93 <Temp>745 <Die>=48 gp=5 err=0
+[0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:12.98 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:13.01 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:13.04 st:1 m_st=1 P_in=6483
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:13.05 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:13.09 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:13.15 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:13.18 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:13.23 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:13.26 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:13.32 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:13.35 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:13.40 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:13.43 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:13.53 ch:02 04 9b
+Rx: 04 9B
+cploss=-1176,comp=1614
+
+17:31:13.56 RP=155;RPpower=6054;Ipa=710;Vpa=9145;Papower=6492;Vin=12000;Vpk=10195
+<Die>=48
+
+17:31:13.59 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:13.60 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:13.67 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:13.70 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:13.76 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:13.77 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:13.84 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:13.88 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:13.93 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:13.95 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:14.01 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.04 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:14.11 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.12 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:14.18 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.21 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:14.28 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.31 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:14.36 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.39 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:14.45 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.48 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:14.53 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.56 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:14.61 <Temp>745 <Die>=48 gp=5 err=0
+
+17:31:14.64 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.67 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:14.70 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.73 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:14.79 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.81 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:14.87 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.90 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:14.97 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:14.99 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:15.08 ch:02 04 9b
+Rx: 04 9B
+cploss=-1193,comp=1614
+
+17:31:15.13 RP=155;RPpower=6054;Ipa=709;Vpa=9133;Papower=6475;Vin=12000;Vpk=10180
+<Die>=48
+
+17:31:15.14 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:15.17 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:15.22 st:1 m_st=1 P_in=6479
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=4 ver:0x1d
+
+17:31:15.23 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:15.25 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:15.31 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:15.34 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:15.41 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:15.42 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:15.49 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:15.52 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:15.56 <Temp>744 <Die>=48 gp=5 err=0
+
+17:31:15.60 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:15.61 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:15.66 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:15.69 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:15.75 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:15.77 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:15.83 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:15.86 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:15.91 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:15.94 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:16.01 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.03 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:16.08 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.11 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:16.18 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.19 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:16.25 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.28 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:16.35 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.38 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:16.42 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.46 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:16.52 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.55 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:16.64 ch:02 04 9b
+Rx: 04 9B
+cploss=-1198,comp=1614
+
+17:31:16.67 RP=155;RPpower=6054;Ipa=708;Vpa=9139;Papower=6470;Vin=12000;Vpk=10195
+<Die>=48
+
+17:31:16.70 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.72 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:16.78 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.81 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:16.88 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.89 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:16.95 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:16.98 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:17.05 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:17.07 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:17.13 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:17.16 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10252;vpa_level=9000;vin=12000
+
+17:31:17.22 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:17.24 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:17.27 <Temp>744 <Die>=49 gp=5 err=0
+
+17:31:17.30 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:17.33 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:17.39 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:17.42 st:1 m_st=1 P_in=6388
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+[0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:17.47 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:17.50 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:17.56 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:17.59 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:17.64 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:17.68 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:17.72 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:17.75 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:17.82 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:17.85 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9145;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:17.91 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:17.92 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:17.99 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:18.02 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:18.08 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:18.10 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:18.19 ch:02 04 9b
+Rx: 04 9B
+cploss=-1192,comp=1617
+
+17:31:18.22 RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10238
+<Die>=48
+
+17:31:18.26 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:18.29 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:18.33 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:18.37 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:18.43 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:18.47 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9133;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:18.51 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:18.54 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:18.61 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:18.65 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:18.69 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:18.72 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:18.77 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:18.80 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:18.87 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:18.91 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:18.95 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:18.98 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:19.02 <Temp>742 <Die>=49 gp=5 err=0
+
+17:31:19.04 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:19.06 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:19.11 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:19.15 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:19.21 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:19.24 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:19.30 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:19.33 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:19.38 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:19.42 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10137;vpa_level=9000;vin=12000
+
+17:31:19.47 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:19.50 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:19.56 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:19.59 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+st:1 m_st=1 P_in=6470
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:19.64 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:19.66 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:19.76 ch:02 04 9b
+Rx: 04 9B
+cploss=-1202,comp=1614
+
+17:31:19.79 RP=155;RPpower=6054;Ipa=708;Vpa=9133;Papower=6466;Vin=12000;Vpk=10180
+<Die>=49
+
+17:31:19.82 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:19.86 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:19.91 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:19.92 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:19.96 <Temp>742 <Die>=49 gp=5 err=0
+
+17:31:19.99 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:20.02 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:20.08 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:20.09 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:20.16 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:20.18 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:20.25 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:20.27 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:20.34 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:20.34 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:20.42 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:20.45 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:20.51 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:20.52 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:20.59 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:20.61 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:20.68 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:20.69 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:20.77 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:20.79 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:20.85 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:20.88 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:20.92 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:20.96 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:21.01 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:21.05 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:21.11 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:21.14 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:21.19 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:21.21 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:21.31 ch:02 04 9b
+Rx: 04 9B
+cploss=-1192,comp=1617
+
+17:31:21.35 RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10238
+<Die>=48
+
+17:31:21.37 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:21.40 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9145;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:21.45 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:21.48 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10252;vpa_level=9000;vin=12000
+
+17:31:21.55 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:21.56 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:21.63 <Temp>742 <Die>=48 gp=5 err=0
+
+17:31:21.64 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:21.66 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:21.71 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:21.75 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:21.76 st:1 m_st=1 P_in=6488
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:21.80 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:21.83 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:21.89 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:21.92 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:21.97 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:22.00 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:22.05 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:22.08 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:22.15 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:22.17 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:22.23 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:22.27 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:22.31 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:22.35 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:22.41 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:22.44 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10008;vpa_level=9000;vin=12000
+
+17:31:22.48 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:22.51 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:22.57 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:22.60 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:22.67 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:22.71 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:22.75 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:22.77 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:22.87 ch:02 04 9b
+Rx: 04 9B
+cploss=-1219,comp=1617
+
+17:31:22.90 RP=155;RPpower=6054;Ipa=706;Vpa=9139;Papower=6452;Vin=12000;Vpk=10238
+<Die>=49
+
+17:31:22.93 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:22.95 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:23.01 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:23.03 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10065;vpa_level=9000;vin=12000
+
+17:31:23.10 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:23.11 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:23.18 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:23.21 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:23.27 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:23.30 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:23.33 <Temp>741 <Die>=49 gp=5 err=0
+
+17:31:23.37 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:23.40 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:23.45 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:23.48 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:23.53 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:23.55 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:23.61 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:23.65 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:23.70 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:23.73 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:23.78 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:23.81 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:23.87 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:23.90 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:23.93 st:1 m_st=1 P_in=6466
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:23.97 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:24.00 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:24.05 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:24.07 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:24.13 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:24.17 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:24.21 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:24.25 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:24.28 <Temp>741 <Die>=49 gp=5 err=0
+
+17:31:24.31 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:24.32 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:24.42 ch:02 04 9b
+Rx: 04 9B
+cploss=-1191,comp=1616
+
+17:31:24.45 RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10080
+<Die>=49
+
+17:31:24.50 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:24.52 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:24.57 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:24.60 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:24.66 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:24.67 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:24.74 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:24.77 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:24.83 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:24.85 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:24.91 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:24.94 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:25.01 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:25.03 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:25.08 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:25.11 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:25.18 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:25.19 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:25.25 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:25.29 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:25.35 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:25.36 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:25.43 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:25.46 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:25.52 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:25.55 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:25.60 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:25.63 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:25.69 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:25.72 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:25.77 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:25.80 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:25.87 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:25.90 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:25.97 ch:02 04 9b
+Rx: 04 9B
+cploss=-1183,comp=1617
+
+17:31:26.01 RP=155;RPpower=6054;Ipa=710;Vpa=9139;Papower=6488;Vin=12000;Vpk=10238
+<Die>=49
+<Temp>741 <Die>=49 gp=5 err=0
+
+17:31:26.04 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:26.07 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:26.12 st:1 m_st=1 P_in=6512
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:26.15 ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:26.21 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:26.24 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:26.31 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:26.32 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9133;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:26.38 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:26.41 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:26.48 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:26.49 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:26.56 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:26.59 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:26.65 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:26.68 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:26.73 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:26.76 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:26.81 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:26.84 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:26.90 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:26.93 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:26.98 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:27.01 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:27.07 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:27.10 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:27.17 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:27.19 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:27.24 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:27.27 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:27.33 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:27.36 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:27.41 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:27.44 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:27.54 ch:02 04 9b
+Rx: 04 9B
+cploss=-1232,comp=1616
+
+17:31:27.57 RP=155;RPpower=6054;Ipa=705;Vpa=9133;Papower=6438;Vin=12000;Vpk=10180
+<Die>=49
+
+17:31:27.60 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:27.61 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:27.69 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:27.73 <Temp>740 <Die>=49 gp=5 err=0
+[0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:27.77 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:27.80 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:27.85 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:27.88 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:27.95 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:27.98 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:28.02 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:28.07 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:28.12 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:28.15 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10137;vpa_level=9000;vin=12000
+
+17:31:28.21 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:28.42 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+st:1 m_st=1 P_in=6447
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:28.46 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:28.49 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:28.54 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:28.59 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:28.63 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:28.67 <Temp>739 <Die>=49 gp=5 err=0
+[0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:28.72 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:28.75 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:28.79 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:28.83 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:28.89 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:28.92 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:28.98 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.01 [0]bridge=0;duty=500;freq=1110;ipa=702;vpa=9133;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:29.09 ch:02 04 9a
+Rx: 04 9A
+cploss=-1178,comp=1610
+
+17:31:29.12 RP=154;RPpower=6015;Ipa=706;Vpa=9133;Papower=6447;Vin=12000;Vpk=10209
+<Die>=49
+
+17:31:29.15 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.18 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:29.25 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.27 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:29.33 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.36 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:29.42 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.44 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:29.50 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.53 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10252;vpa_level=9000;vin=12000
+
+17:31:29.59 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.62 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:29.67 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.70 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:29.76 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.79 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10152;vpa_level=9000;vin=12000
+
+17:31:29.84 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.87 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:29.92 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:29.95 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:30.02 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:30.05 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:30.09 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:30.14 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:30.19 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:30.23 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:30.27 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:30.32 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:30.36 <Temp>739 <Die>=49 gp=5 err=0
+
+17:31:30.39 ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:30.44 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:30.47 st:1 m_st=1 P_in=6479
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+[0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:30.53 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:30.56 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:30.64 ch:02 04 9b
+Rx: 04 9B
+cploss=-1218,comp=1616
+
+17:31:30.67 RP=155;RPpower=6054;Ipa=706;Vpa=9139;Papower=6452;Vin=12000;Vpk=10224
+<Die>=49
+
+17:31:30.71 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:30.75 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:30.80 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:30.84 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:30.89 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:30.90 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:30.97 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:31.00 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:31.06 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:31.09 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:31.14 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:31.17 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:31.23 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:31.26 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:31.31 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:31.36 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:31.41 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:31.44 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:31.49 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:31.52 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9145;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:31.56 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:31.59 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:31.66 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:31.69 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:31.75 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:31.78 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:31.83 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:31.86 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:31.92 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:31.95 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:32.00 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:32.03 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:32.07 <Temp>739 <Die>=49 gp=5 err=0
+
+17:31:32.11 ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:32.21 ch:02 04 9b
+Rx: 04 9B
+cploss=-1185,comp=1614
+
+17:31:32.24 RP=155;RPpower=6054;Ipa=709;Vpa=9145;Papower=6483;Vin=12000;Vpk=10180
+<Die>=49
+
+17:31:32.27 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:32.30 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:32.35 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:32.39 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:32.45 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:32.48 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:32.52 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:32.55 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:32.61 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:32.65 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+st:1 m_st=1 P_in=6447
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:32.69 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:32.72 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:32.79 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:32.82 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:32.86 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:32.90 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:32.96 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:33.23 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+<Temp>739 <Die>=49 gp=5 err=0
+ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+ch:02 03 13
+Rx: 03 13
+CE=19
+[0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:33.24 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:33.30 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:33.33 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9133;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:33.38 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:33.41 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:33.48 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:33.50 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:33.56 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:33.59 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:33.65 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:33.68 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:33.76 ch:02 04 9b
+Rx: 04 9B
+cploss=-1189,comp=1614
+
+17:31:33.79 RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10195
+<Die>=49
+
+17:31:33.82 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:33.85 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:33.92 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:33.93 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:33.99 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.03 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:34.09 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.10 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:34.17 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.20 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:34.26 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.28 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:34.34 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.37 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:34.43 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.45 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:34.51 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.55 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:34.60 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.63 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:34.68 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.71 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9145;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:34.74 <Temp>738 <Die>=49 gp=5 err=0
+
+17:31:34.79 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.82 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+st:1 m_st=1 P_in=6479
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:34.85 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.88 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:34.94 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:34.96 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:35.02 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:35.05 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:35.12 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:35.13 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9145;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:35.20 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:35.24 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:35.32 ch:02 04 9b
+Rx: 04 9B
+
+17:31:35.34 cploss=-1200,comp=1616
+RP=155;RPpower=6054;Ipa=708;Vpa=9139;Papower=6470;Vin=12000;Vpk=10224
+<Die>=49
+
+17:31:35.38 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:35.41 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:35.46 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:35.49 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:35.56 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:35.59 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:35.65 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:35.67 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:35.73 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:35.74 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:35.81 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:35.84 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:35.90 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:35.92 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:35.98 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.01 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:36.07 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.10 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:36.16 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.19 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:36.25 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.26 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:36.33 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.37 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:36.42 <Temp>738 <Die>=49 gp=5 err=0
+ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.43 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:36.50 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.53 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:36.59 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.61 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:36.68 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.70 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:36.75 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.78 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:36.87 ch:02 04 9b
+Rx: 04 9B
+cploss=-1183,comp=1617
+
+17:31:36.91 RP=155;RPpower=6054;Ipa=710;Vpa=9139;Papower=6488;Vin=12000;Vpk=10238
+<Die>=49
+
+17:31:36.94 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:36.97 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:37.00 st:1 m_st=1 P_in=6452
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:37.03 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.05 [0]bridge=0;duty=500;freq=1110;ipa=705;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:37.11 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.14 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:37.20 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.23 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:37.28 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.31 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:37.36 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.39 <Temp>738 <Die>=49 gp=5 err=0
+[0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:37.45 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.47 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:37.53 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.56 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:37.63 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.64 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:37.72 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.75 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:37.79 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.82 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:37.89 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:37.90 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:37.97 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.01 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:38.06 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.07 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:38.14 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.18 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:38.23 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.25 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10252;vpa_level=9000;vin=12000
+
+17:31:38.31 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.34 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:38.44 ch:02 04 9b
+Rx: 04 9B
+
+17:31:38.45 cploss=-1192,comp=1617
+RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10238
+<Die>=49
+
+17:31:38.50 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.51 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:38.58 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.61 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:38.67 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.70 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9133;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:38.75 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.79 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:38.84 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.86 [0]bridge=0;duty=500;freq=1110;ipa=712;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:38.92 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:38.95 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:39.02 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:39.03 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:39.06 <Temp>737 <Die>=49 gp=5 err=0
+
+17:31:39.09 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:39.13 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:39.19 st:1 m_st=1 P_in=6488
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:39.20 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9145;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:39.42 ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:39.47 ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:39.52 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:39.55 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:39.61 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:39.64 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:39.69 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:39.72 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:39.78 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:39.83 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:39.88 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:39.90 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9133;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:39.99 ch:02 04 9b
+Rx: 04 9B
+cploss=-1177,comp=1615
+
+17:31:40.04 RP=155;RPpower=6054;Ipa=710;Vpa=9145;Papower=6492;Vin=12000;Vpk=10209
+<Die>=49
+
+17:31:40.07 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:40.10 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:40.13 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:40.18 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:40.22 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:40.25 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:40.30 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:40.33 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:40.40 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:40.44 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:40.48 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:40.51 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:40.57 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:40.60 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:40.65 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:40.68 [0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:40.74 ch:02 03 13
+Rx: 03 13
+CE=19
+
+17:31:40.77 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10137;vpa_level=9000;vin=12000
+
+17:31:40.80 <Temp>736 <Die>=49 gp=5 err=0
+
+17:31:40.87 ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9145;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:40.92 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:40.95 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10195;vpa_level=9000;vin=12000
+
+17:31:40.99 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:41.02 [0]bridge=0;duty=500;freq=1110;ipa=710;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:41.09 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:41.12 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:41.17 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:41.21 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:41.26 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:41.29 [0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:41.34 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:41.37 st:1 m_st=1 P_in=6479
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+[0]bridge=0;duty=500;freq=1110;ipa=709;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:41.43 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:41.47 [0]bridge=0;duty=500;freq=1110;ipa=708;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:41.55 ch:02 04 9b
+Rx: 04 9B
+cploss=-1189,comp=1614
+
+17:31:41.60 RP=155;RPpower=6054;Ipa=709;Vpa=9139;Papower=6479;Vin=12000;Vpk=10180
+<Die>=49
+
+17:31:41.63 ch:02 03 12
+Rx: 03 12
+CE=18
+[0]bridge=0;duty=500;freq=1110;ipa=706;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:41.69 ch:02 03 11
+Rx: 03 11
+CE=17
+
+17:31:41.72 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10166;vpa_level=9000;vin=12000
+
+17:31:41.75 <Temp>736 <Die>=49 gp=5 err=0
+
+17:31:41.78 ch:0b 03 0f
+Rx: 03 0F
+CE=15
+
+17:31:41.82 [0]bridge=0;duty=500;freq=1110;ipa=718;vpa=9139;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:41.86 ch:02 03 12
+Rx: 03 12
+CE=18
+
+17:31:41.89 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10238;vpa_level=9000;vin=12000
+
+17:31:41.96 ch:0b 03 10
+Rx: 03 10
+CE=16
+
+17:31:42.00 [0]bridge=0;duty=500;freq=1110;ipa=716;vpa=9139;vpk=10180;vpa_level=9000;vin=12000
+
+17:31:42.04 ch:0b 03 10
+Rx: 03 10
+CE=16
+
+17:31:42.07 [0]bridge=0;duty=500;freq=1110;ipa=713;vpa=9139;vpk=10224;vpa_level=9000;vin=12000
+
+17:31:42.12 ch:02 03 2f
+Rx: 03 2F
+CE=47
+
+17:31:42.16 [0]bridge=0;duty=500;freq=1110;ipa=580;vpa=9145;vpk=10209;vpa_level=9000;vin=12000
+
+17:31:42.21 ch:03 03 2f
+Rx: 03 2F
+CE=47
+
+17:31:42.24 [0]bridge=0;duty=500;freq=1110;ipa=478;vpa=9145;vpk=9604;vpa_level=9000;vin=12000
+
+17:31:42.29 ch:0b 03 21
+Rx: 03 21
+CE=33
+
+17:31:42.32 [0]bridge=0;duty=500;freq=1110;ipa=485;vpa=9145;vpk=9806;vpa_level=9000;vin=12000
+
+17:31:42.38 ch:02 03 2c
+Rx: 03 2C
+CE=44
+
+17:31:42.41 [0]bridge=0;duty=500;freq=1110;ipa=304;vpa=9157;vpk=9777;vpa_level=9000;vin=12000
+
+17:31:43.31 <Temp>734 <Die>=63 gp=5 err=0
+
+17:31:43.48 SAVE
+
+17:31:43.52 st:1 m_st=1 P_in=2512
+POW:15 lim:22 cmd:0x0 load:0x0 fo:1
+HALL_st:1 HALL_vol=2 ver:0x1d
+
+17:31:43.89 exp: 15
+
+17:31:43.90 Cnt:25;2538
+
+17:31:43.98 Cnt:25;2539
+
+17:31:44.10 Cnt:25;2539
+
+17:31:44.19 Cnt:26;2536
+
+17:31:44.30 Cnt:26;2537
+
+17:31:44.39 Cnt:26;2537
+
+17:31:44.50 Cnt:26;2537
+
+17:31:44.53 Ping:Freq=1460,Duty=450,VIN=12000,VPA=9187,IPA=42,vpalevel=9000
+
+17:31:44.55 <Die>=43
+
+17:31:44.69 <Temp>736 <Die>=43 gp=0 err=0
+
+17:31:44.72 Cnt:26;2538
+
+17:31:44.81 Cnt:26;2537
+
+17:31:44.92 Cnt:26;2539
+
+17:31:45.02 Cnt:26;2537
+

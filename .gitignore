@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 构建产物
+build/
+build_tmp/
+dist_build/
+*.spec
+*.exe
+
+# 运行时数据
+dist/
+logs/
+logs-dev/
+config.json
+config.dev.json
+stall.log
+*.log
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
