@@ -24,3 +24,8 @@ stall.log
 Thumbs.db
 .idea/
 .vscode/
+
+# 本机自用的辅助脚本（不随开源仓库发布）
+build_exe_local.bat
+export_plaintext.bat
+make_plaintext.py

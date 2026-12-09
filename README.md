@@ -376,6 +376,44 @@ python _bench_stress.py 5000 5 burst
 脚本会打印单次界面刷新的中位/P99/最大停顿、显示跳过字节数、队列是否
 清空；1 Mbps 时停顿应在几十毫秒以内。
 
+## 发布到 GitHub
+
+仓库地址：<https://github.com/jt-xsx/Uart-sfp>
+
+### 一次性配置（用 SSH 免密码推送）
+
+1. 生成密钥（已有就跳过）：
+   ```bat
+   ssh-keygen -t ed25519 -C "your-name@example.com"
+   ```
+2. 把公钥内容加到 GitHub：`%USERPROFILE%\.ssh\id_ed25519.pub` 全文复制，
+   浏览器打开 <https://github.com/settings/keys> → **New SSH key** → 粘贴 → 保存。
+3. 把远端换成 SSH 地址并验证：
+   ```bat
+   git remote set-url origin git@github.com:jt-xsx/Uart-sfp.git
+   ssh -T git@github.com
+   ```
+   看到 `Hi <用户名>! You've successfully authenticated` 就配好了，之后推送不再需要 token。
+
+### 日常上传
+
+```bat
+publish.bat "2.9.0: 新增 XXX，修复 YYY"
+```
+
+它会依次：跑单元测试（不过就中止）→ `git add -A` → 提交（没有改动就跳过）→
+`git push origin HEAD`。不带参数时用时间戳当提交说明。
+
+想先打包再上传，就先双击 `build_exe.bat`，确认 `dist\Uart-sfp.exe` 正常，再跑 `publish.bat`。
+
+### 发 Release
+
+安装了 [GitHub CLI](https://cli.github.com/) 的话：
+
+```bat
+gh release create v2.8.0 dist\Uart-sfp_2.8.0.exe --title "Uart-sfp 2.8.0" --notes-file RELEASE_NOTES.md
+```
+
 ## 常见问题
 
 **导入日志没有曲线**
