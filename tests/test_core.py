@@ -527,27 +527,28 @@ class LogTests(unittest.TestCase):
             self.assertEqual(meta["data_bytes"], len(payload))
             self.assertTrue(meta["closed"])
 
-    def test_hour_rotation(self):
+    def test_one_file_per_session_across_hours(self):
+        """跨小时、跨天都写在同一个文件里，直到 stop()。"""
         clock = [datetime(2026, 11, 2, 11, 59, 50).timestamp()]
         with tempfile.TemporaryDirectory() as tmp:
             log = LogArchive(tmp, "COM3", now_fn=lambda: clock[0])
             log.start()
             log.write(b"before")
             self._wait_for_path(log)
+            first = log.snapshot()["path"]
             clock[0] = datetime(2026, 11, 2, 12, 0, 5).timestamp()
             log.write(b"after")
+            clock[0] = datetime(2026, 11, 3, 8, 30, 0).timestamp()
+            log.write(b"next-day")
             time.sleep(0.2)
             log.stop(join=True)
             files = sorted(
                 glob.glob(os.path.join(tmp, "**", "*.txt"), recursive=True)
             )
-            self.assertEqual(len(files), 2)
-            contents = []
-            for path in files:
-                with open(path, "rb") as handle:
-                    contents.append(handle.read())
-            self.assertIn(b"before", contents)
-            self.assertIn(b"after", contents)
+            self.assertEqual(len(files), 1)
+            self.assertEqual(os.path.normpath(files[0]), os.path.normpath(first))
+            with open(files[0], "rb") as handle:
+                self.assertEqual(handle.read(), b"beforeafternext-day")
 
     @staticmethod
     def _wait_for_path(log, timeout=2.0):

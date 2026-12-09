@@ -29,6 +29,7 @@ from typing import Dict, List, Optional, Tuple
 
 import ntc_keyword
 import qi_protocol
+import realtime_view
 import theme
 from data_parser import (
     AXIS_LABELS,
@@ -77,7 +78,7 @@ CONFIG_PATH = os.path.join(
 ICON_PATH = os.path.join(RESOURCE_DIR, "app.ico")
 AUTO_TEXT = "自动识别"
 MANUAL_TEXT = "手动输入…"
-APP_VERSION = "2.7.0"
+APP_VERSION = "2.8.0"
 WINDOW_TITLE = "%s v%s%s" % (
     APP_NAME, APP_VERSION, "  ·  源码调试" if DEV_MODE else ""
 )
@@ -187,12 +188,12 @@ if DEV_MODE:
     # 源码调试默认写到 logs-dev，避免和正式版日志混在一起
     DEFAULTS["log_dir"] = "logs-dev"
 
-HELP_TEXT = """Uart-sfp 串口调试助手 v2.7.0
+HELP_TEXT = """Uart-sfp 串口调试助手 v2.8.0
 
 一、连接与绘图
 1. 左上角选择串口（没有硬件时可选 DEMO 模拟数据）。
 2. 点击串口旁的绿点打开串口；灰点=未连接，绿点=已连接，再点一次关闭。
-3. 波特率在“☰ 菜单 → 波特率”中设置：可选择常用速率、自动识别或手动输入。
+3. 波特率在“☰ 菜单 → 波特率选择”中设置：可选择常用速率、自动识别或手输。
    “自动识别波特率档位…”可以自定义自动识别时尝试的速率。
 4. 顶部“自动滚屏”控制 log框是否一直显示最新数据；关闭后 log 仍继续
    接收和写入日志，只是不自动追到底部。
@@ -207,13 +208,16 @@ HELP_TEXT = """Uart-sfp 串口调试助手 v2.7.0
    - 暂停：只暂停曲线刷新，log 接收、数据帧和日志继续保存；
      恢复后会把暂停期间的曲线一次性补画出来。
    - 结束：自动把当前曲线保存为 PNG；日志继续保存到关闭串口为止。
-7. “导入”可以选择之前保存的 .txt 文件（也兼容旧版 .log），用当前关键字规则生成曲线。
-   也可以直接把 .txt 文件拖到绘图框或 log框上；导入后如果修改关键字，
-   程序会自动按新规则刷新一次曲线和 log框内容。
+7. log框右上角的“导入”可以选择之前保存的 .txt 文件（也兼容旧版 .log），
+   用当前关键字规则生成曲线。也可以直接把 .txt 文件拖到绘图框或 log框上；
+   导入后如果修改关键字，程序会自动按新规则刷新一次曲线和 log框内容。
    日志行首有时间戳（如 [12:00:00.000]、2024-01-02 12:00:00）时，
    X 轴使用日志中的真实时间；没有时间戳时按帧顺序自动生成 20ms 时间轴。
    导入时和实时用同一套匹配规则（不再额外跳标签）；超长日志
    会按整段等间隔抽样，不会只剩后半段。
+8. 菜单“实时数据显示…”打开一个独立小窗口，按关键字列出当前值和更新时间；
+   它不抢焦点，主界面照常缩放、滚动、开菜单，关掉它也不影响采集。
+   某个关键字超过 3 秒没有新数据时，那一行会变灰，方便看出是哪路断流。
 
 二、曲线关键字（☰ 菜单 → 曲线关键字设置…）
 设备按行发送，关键字后面的第一个数字会被提取成曲线：
@@ -270,6 +274,7 @@ HELP_TEXT = """Uart-sfp 串口调试助手 v2.7.0
   应用后这个关键字会自动加进曲线关键字列表，图例显示成“曲线名(℃)”，
   导入的历史日志也会按新参数重算；电压不在 0~Vref 之间的点会自动跳过，
   状态栏提示“NTC 电压越界跳过 N 点”。取消勾选后再应用即恢复原始数值。
+- 参数改完直接关掉窗口也会保存（2.7.0 起）：下次打开还是这套 Rup/Vref/R25/B。
 
 五、log框与提醒框（右侧上下两格）
 上方 log框只显示可读文本：CR/LF 正常换行，TAB 保留，其他控制字符不显示，
@@ -277,7 +282,7 @@ HELP_TEXT = """Uart-sfp 串口调试助手 v2.7.0
 （☰ 菜单 → log 框字体设置 里可关）。
 下方提醒框会自动收集包含提醒关键字（默认 exp:，可增删）的行，整行
 在 log框中显示为红色，并附带时间戳。日志文件始终保存原始 bytes。
-导入的 .txt 也可以直接拖到绘图框或 log框；修改关键字后会自动刷新一次。
+导入在 log框右上角；.txt 也可以直接拖到绘图框或 log框；修改关键字后会自动刷新。
 右上角“折叠绘图”可隐藏绘图框，只保留 log框和提醒框，窗口收窄变高；
 再点“展开绘图”恢复绘图框和原来的窗口大小。
 “☰ 菜单 → log 框显示”可以选 log框字号（8~18），也可以单独改文字颜色和
@@ -288,7 +293,8 @@ HELP_TEXT = """Uart-sfp 串口调试助手 v2.7.0
   乱码可试 GBK。
 - 日志路径在“☰ 菜单 → 日志保存路径…”中修改。
 - 打开串口就开始新建日志，不需要先点“开始”；点“开始”绘图时会另起
-  一个日志文件，方便按会话分档。日志按小时/大小切分，目录形如：
+  一个日志文件，方便按会话分档。同一个文件会一直写下去（不再每小时切分），
+  直到关闭串口/结束程序；只有单个文件超过 max_log_mb 时才续一个新文件：
       logs/2026-11/端口_日期_时分秒.txt
   只按月份分文件夹（一个月一个目录）；同目录 .meta.json 记录串口参数、
   关键字规则和起止时间。
@@ -656,6 +662,10 @@ class SerialApp:
         self._rx_dropped = 0
         # NTC 换算时电压越界、被跳过的点数
         self._ntc_skipped = 0
+        # 每个关键字最新一条数据（关键字 -> (数值, 时间)），给“实时数据”窗口用
+        self._latest: Dict[str, Tuple[float, float]] = {}
+        self._realtime_window: Optional[realtime_view.RealtimeWindow] = None
+        self._last_realtime_update = 0.0
         self._last_follow = 0.0
         self._last_status_update = 0.0
         self._plot_dirty = False
@@ -911,6 +921,7 @@ class SerialApp:
             label="提醒关键字（红色/下方框）…",
             command=self._edit_alert_keywords,
         )
+        menu.add_command(label="实时数据显示…", command=self._open_realtime)
 
         menu.add_separator()
         menu.add_command(label="日志保存路径…", command=self._choose_log_dir)
@@ -924,7 +935,6 @@ class SerialApp:
         menu.add_separator()
         menu.add_command(label="使用说明", command=self._show_help)
 
-        theme.style_menu(menu)
         theme.style_menu(menu)
 
     # ---- log 框显示（字号/文字颜色/背景颜色）--------------------------
@@ -1134,11 +1144,6 @@ class SerialApp:
             variant="quiet", width=58, height=28, font_size=9,
         )
         self.help_btn.pack(side=tk.RIGHT)
-        self.import_btn = theme.FlatButton(
-            left_header, text="导入", command=self._import_log,
-            variant="ghost", width=70, height=30,
-        )
-        self.import_btn.pack(side=tk.RIGHT, padx=(8, 0))
         self.end_btn = theme.FlatButton(
             left_header, text="结束", command=self._end_recording,
             variant="soft", width=78, height=30,
@@ -1198,6 +1203,11 @@ class SerialApp:
             variant="soft", width=78, height=30, font_size=9,
         )
         self.raw_clear_btn.pack(side=tk.RIGHT)
+        self.import_btn = theme.FlatButton(
+            right_header, text="导入", command=self._import_log,
+            variant="ghost", width=70, height=30,
+        )
+        self.import_btn.pack(side=tk.RIGHT, padx=(0, 8))
         self.qi_toggle_btn = theme.FlatButton(
             right_header, text=self._qi_button_text(), command=self._toggle_qi,
             variant="primary" if self.cfg.get("qi_enabled") else "ghost",
@@ -1910,6 +1920,7 @@ class SerialApp:
         self._clear_exp_box()
         self._decoder = self._make_decoder()
         self.parser.set_rules(self.keyword_rules, reset=True)
+        self._latest.clear()
         self._plot_dirty = False
         self._session_rx = 0
         self._frame_count = 0
@@ -2355,7 +2366,8 @@ class SerialApp:
             and not self._importing
             and self.state not in ("opening", "scanning", "closing")
         )
-        self.import_btn.configure(state="normal" if can_import else "disabled")
+        if hasattr(self, "import_btn"):
+            self.import_btn.configure(state="normal" if can_import else "disabled")
         if self.state == "open":
             if self.recording and self.plot_paused:
                 self.pill.configure(
@@ -2514,6 +2526,15 @@ class SerialApp:
                 self._refresh_status()
                 self._refresh_log_status()
                 self._last_status_update = now
+            if (
+                self._realtime_window is not None
+                and now - self._last_realtime_update >= 0.2
+            ):
+                try:
+                    self._realtime_window.set_values(self._latest)
+                except tk.TclError:
+                    self._realtime_window = None
+                self._last_realtime_update = now
             elapsed = time.monotonic() - started
             if elapsed >= STALL_WARN_SECONDS:
                 self._log_stall(elapsed)
@@ -2651,7 +2672,14 @@ class SerialApp:
         if not self.recording:
             return
         # 即使绘图暂停，也继续收帧和写入日志；_pump 只是不重绘。
-        self.plot.append_frames(self._convert_frames(frames))
+        converted = self._convert_frames(frames)
+        self.plot.append_frames(converted)
+        # frame.timestamp 是相对时间（互斥量计时），这里记的是收到数据的墙上时间
+        arrived = time.time()
+        for frame in converted:
+            if not frame.values:
+                continue
+            self._latest[frame.keyword] = (float(frame.values[0]), arrived)
         self._frame_count += len(frames)
         self._plot_dirty = True
 
@@ -3416,6 +3444,38 @@ class SerialApp:
         self.cfg = self._collect_config()
         save_config(self.cfg)
 
+    # ---- 实时数据显示窗口 -------------------------------------------
+    def _realtime_port_label(self) -> str:
+        port = self._active_port or ""
+        if not port:
+            return "未连接"
+        baud = self._active_baud or ""
+        return "%s · %s" % (port, baud) if baud else port
+
+    def _open_realtime(self) -> None:
+        """打开（或前置）实时数据窗口；它不抢焦点，主界面照常操作。"""
+        window = self._realtime_window
+        if window is not None:
+            try:
+                window.deiconify()
+                window.lift()
+                window.set_port(self._realtime_port_label())
+                window.set_values(self._latest)
+                return
+            except tk.TclError:
+                self._realtime_window = None
+        self._realtime_window = realtime_view.RealtimeWindow(
+            self.root,
+            on_close=self._on_realtime_closed,
+            port_label=self._realtime_port_label(),
+        )
+        self._realtime_window.set_values(self._latest)
+        self._last_realtime_update = time.monotonic()
+        self._set_status_note("实时数据窗口已打开（不会挡住主界面操作）", 4.0)
+
+    def _on_realtime_closed(self) -> None:
+        self._realtime_window = None
+
     def _show_help(self) -> None:
         win = tk.Toplevel(self.root)
         win.title("使用说明 · %s" % APP_NAME)
@@ -3468,6 +3528,12 @@ class SerialApp:
         if self._closing_app:
             return
         self._closing_app = True
+        if self._realtime_window is not None:
+            try:
+                self._realtime_window.close()
+            except tk.TclError:
+                pass
+            self._realtime_window = None
         if self._pump_id is not None:
             try:
                 self.root.after_cancel(self._pump_id)

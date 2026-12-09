@@ -578,6 +578,30 @@ def main() -> int:
         assert labels[0] == "波特率选择", labels[:4]
         assert labels[1].startswith("串口参数"), labels[:4]
         assert labels[2].startswith("自动识别波特率档位"), labels[:4]
+        assert "实时数据显示…" in labels, labels
+
+        # 2.8.0：“导入”按钮搬到 log 框头部，绘图框头部不再有它
+        import_parent = application.import_btn.winfo_parent()
+        assert "panedwindow" in import_parent, import_parent
+        assert application.import_btn.winfo_ismapped() in (0, 1)
+
+        # 2.8.0：实时数据窗口不是模态的，能显示关键字当前值
+        application._open_realtime()
+        root.update()
+        window = application._realtime_window
+        assert window is not None, "realtime window did not open"
+        clock = time.time()
+        window.set_values({"DATA": (26.35, clock), "TEMP": (1036.9, clock - 10.0)})
+        root.update()
+        rows = {keyword: window.tree.item(iid) for keyword, iid in window._rows.items()}
+        assert set(rows) == {"DATA", "TEMP"}, rows
+        assert rows["DATA"]["values"][0] == "26.35", rows["DATA"]
+        stale_tags = window.tree.item(window._rows["TEMP"], "tags")
+        assert "stale" in stale_tags, stale_tags
+        assert window.grab_current() is None, "realtime window must not grab input"
+        window.close()
+        root.update()
+        assert application._realtime_window is None
 
         application._on_close()
         application = None

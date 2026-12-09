@@ -9,7 +9,8 @@
 方便长期保存和查找。
 .txt 文件写入的是串口原始 bytes，不添加时间戳、不改变换行符，
 因此可以用其他工具逐字节回放/分析。时间信息在目录、文件名和
-.meta.json 中。每小时自动换一个新文件，单个文件超过上限也会切换。
+.meta.json 中。一次会话（stop 之前）始终写同一个文件；
+单个文件超过上限时才续写下一个文件。
 """
 
 from __future__ import annotations
@@ -76,8 +77,7 @@ class LogArchive:
 
         self._file = None
         self._path: Optional[str] = None
-        self._current_hour: Optional[int] = None
-        self._current_month: Optional[str] = None
+        self._session_folder: Optional[str] = None
         self._bytes_in_file = 0
         self._bytes_total = 0
         self._error: Optional[str] = None
@@ -200,14 +200,9 @@ class LogArchive:
 
     def _ensure_file(self, now: float) -> None:
         moment = datetime.fromtimestamp(now)
-        month_key = moment.strftime("%Y-%m")
-        hour_key = moment.hour
-
-        if (
-            self._file is not None
-            and self._current_month == month_key
-            and self._current_hour == hour_key
-        ):
+        # 一次会话只写一个文件：不再按小时切分，直到 stop()/关闭为止。
+        # （单文件超过 max_file_bytes 时仍会续一个新文件，避免单文件无限增大）
+        if self._file is not None:
             return
 
         self._close_file()
@@ -222,8 +217,7 @@ class LogArchive:
 
         self._file = open(path, "ab", buffering=64 * 1024)
         self._path = path
-        self._current_month = month_key
-        self._current_hour = hour_key
+        self._session_folder = folder
         self._bytes_in_file = 0
         self._last_flush = 0.0
         with self._lock:
