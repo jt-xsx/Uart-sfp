@@ -114,7 +114,7 @@ DATA:25.6 TEMP:60.2 PRESS:101.3
   与绘图区背景一致，看起来像图内说明。标题写入配置，下次启动自动恢复。
 - 右键菜单还可以：显示/隐藏节点数值、复制图片、图片另存为、修改标题、修改坐标轴范围。
 - 坐标轴尽量使用普通十进制；100000 以下不使用科学计数法。
-- 网格线分主刻度、半刻度两档，刻度数量随窗口大小自动加密：例如 4 秒窗口
+- 网格线分主刻度、半刻度两档，刻度数量随窗口大小自动加细：例如 4 秒窗口
   横轴每 0.5 秒一格，纵轴一般有 7~11 格，估读数值更直接。
 
 ![绘图区标题栏](screenshot_title.png)
@@ -315,6 +315,7 @@ serial_assistant/
   ntc_calc.py         NTC 温度/电压换算公式
   ntc_dialog.py       NTC 换算弹窗（含采样电压关键字设置）
   ntc_keyword.py      采样电压关键字 → 温度曲线的换算
+  realtime_view.py    实时数据小窗口（不影响主界面操作）
   capture.py          GDI 截图/PNG
   theme.py            颜色和控件样式
   version_info.txt    exe 版本信息
@@ -374,29 +375,6 @@ python _bench_stress.py 5000 5 burst
 
 脚本会打印单次界面刷新的中位/P99/最大停顿、显示跳过字节数、队列是否
 清空；1 Mbps 时停顿应在几十毫秒以内。
-
-## 打包出来的 exe 别人打不开 / 文件显示被加密
-
-公司电脑上的终端加密系统会把**由 python.exe 写入的文件**（包括 PyInstaller 生成的 exe、`config.json`、源码 .py）标记成密文：本机能正常用，拷给别人却是密文，对方无法运行。判断方法：在本机 PowerShell 里执行 `Get-FileHash dist\Uart-sfp.exe -Algorithm SHA256`，如果报"拒绝访问"就是密文，能算出哈希则是明文。
-
-处理办法（`build_exe.bat` 已自动做完第一步）：
-
-1. 打包完成后，脚本用 `make_plaintext.py` 把 exe 读成 base64，再交给 PowerShell 的
-   `[IO.File]::WriteAllBytes` 写回 `dist\Uart-sfp.exe`。PowerShell 自己写出的文件是
-   明文，所以这个 exe 可以直接发给别人。
-   > 早先版本是用 `certutil -decode` 落盘，但部分安全软件会把 `certutil -decode`
-   > 当成可疑行为直接拦掉（报 `Access is denied`），因此改为 PowerShell 直接写字节。
-2. 其它文件（源码、日志、截图）想给别人时，用同目录的 `export_plaintext.bat`：
-
-   ```bat
-   export_plaintext.bat "dist\logs\2026-11\COM4_20261120_101500.txt"
-   ```
-
-   会在原文件旁边生成 `*_plain.txt` 明文副本；也可以指定输出路径 `export_plaintext.bat 源文件 D:\share\x.txt`。
-
-3. 治本的办法是请 IT 把项目目录加入加密客户端的"不加密目录/白名单"，或在客户端里走"解密/外发申请"。
-
-注意：直接对已加密的文件做覆盖写（复制、另存为）仍然是密文，必须删掉目标文件再由 PowerShell 写出，`export_plaintext.bat` 和 `build_exe.bat` 都已经按这个顺序处理。
 
 ## 常见问题
 

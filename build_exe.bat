@@ -26,8 +26,7 @@ if exist "dist\Uart-sfp.exe" (
     if not exist "dist\backup" mkdir "dist\backup"
     powershell -NoProfile -Command "$p = 'dist\Uart-sfp.exe'; $v = (Get-Item $p).VersionInfo.FileVersion; if (-not $v) { $v = 'unknown' }; $t = Get-Date -Format 'yyyyMMdd_HHmmss'; $d = 'dist\backup\Uart-sfp_' + $v + '_' + $t + '.exe'; Copy-Item $p $d -Force; Write-Host ('  已备份：' + $d)"
     if errorlevel 1 (
-        echo 备份失败（旧 exe 可能被加密系统锁住），已中止。
-        echo 可以先运行 export_plaintext.bat 把旧 exe 导出成明文再备份。
+        echo 备份失败（旧 exe 可能正在被占用），已中止。
         pause
         exit /b 1
     )
@@ -46,15 +45,12 @@ if not errorlevel 1 (
     echo.
 )
 
-echo 正在写入可分享的明文 exe（本机加密系统会把 python 生成的文件标成密文）...
-powershell -NoProfile -Command "$src = 'dist_build\Uart-sfp.exe'; $dst = '!TARGET!'; $b64 = (python 'make_plaintext.py' $src) -join ''; if (-not $b64) { Write-Host '  [WARN] 读取失败，exe 可能仍是密文'; exit 1 }; if (Test-Path $dst) { Remove-Item $dst -Force }; [IO.File]::WriteAllBytes((Join-Path (Get-Location).Path $dst), [Convert]::FromBase64String($b64)); Write-Host ('  已写入：' + $dst)"
+copy /y "dist_build\Uart-sfp.exe" "!TARGET!" >nul
 if errorlevel 1 (
     echo 写入失败（目标文件可能被占用），新产物保留在 dist_build\Uart-sfp.exe。
     pause
     exit /b 1
 )
-
-powershell -NoProfile -Command "try { Get-FileHash '!TARGET!' -Algorithm SHA256 | Out-Null; Write-Host '  已确认是明文 exe，可以直接发给别人。' } catch { Write-Host '  [WARN] 仍是密文：请用 export_plaintext.bat 重新导出一次。' }"
 
 rmdir /s /q build_tmp 2>nul
 del /q Uart-sfp.spec 2>nul
